@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>YapCam Floating Teleprompter</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <header class="head">
+        <img src="icons/icon-48.png" width="28" height="28" alt="YapCam" class="logo" />
+        <div>
+          <h1>YapCam Teleprompter</h1>
+          <p class="sub">Float your script right under your webcam</p>
+        </div>
+      </header>
+
+      <label class="label" for="scriptBox">
+        <span>Your script</span>
+        <span id="meta" class="meta">0 words</span>
+      </label>
+      <textarea
+        id="scriptBox"
+        rows="6"
+        placeholder="Paste your talking points or video script here..."
+      ></textarea>
+
+      <button id="launchBtn" class="primary" type="button">
+        Float Teleprompter on This Tab
+      </button>
+      <p id="err" class="err" role="alert" hidden></p>
+
+      <p class="tip">
+        Tip: Highlight text on any page, right-click, and choose
+        <strong>Read in YapCam Teleprompter</strong>. Shortcut: <code>Alt+Shift+Y</code>.
+      </p>
+
+      <footer class="foot">
+        <a
+          href="https://yapcam.cc/teleprompter?mode=record&utm_source=browser-extension&utm_medium=__STORE__&utm_campaign=popup"
+          target="_blank"
+          rel="noopener"
+        >
+          Webcam Recorder
+        </a>
+        <a
+          href="https://yapcam.cc/pricing?utm_source=browser-extension&utm_medium=__STORE__&utm_campaign=popup"
+          target="_blank"
+          rel="noopener"
+        >
+          Web Pro
+        </a>
+        <a
+          href="https://apps.apple.com/app/id6809358324"
+          target="_blank"
+          rel="noopener"
+        >
+          iPhone App
+        </a>
+      </footer>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
