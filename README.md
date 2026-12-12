@@ -35,3 +35,10 @@ Produces store-specific Manifest V3 zips for Firefox, Chrome, Microsoft Edge, an
 ## License
 
 MIT License (c) 2026 O-mega Enterprise, Inc. (YapCam, https://yapcam.cc)
+
+
+## Free OBS Studio Dock & 56 Video Script Templates Pack (CC BY 4.0)
+
+- [Download OBS Teleprompter Dock + 56 Script Templates Bundle (ZIP)](https://github.com/founden-bot/yapcam-floating-teleprompter/releases/download/v1.0.0/yapcam-obs-teleprompter-and-script-pack.zip)
+- [Microsoft Edge Add-ons Store Listing (Live)](https://microsoftedge.microsoft.com/addons/detail/kkjmeinplhmikledijgillgaoffeefap)
+- [Free Web Teleprompter (No Login)](https://yapcam.cc/teleprompter) | [OBS Custom Browser Dock](https://yapcam.cc/obs-dock) | [YapCam Pro](https://yapcam.cc/pricing)
