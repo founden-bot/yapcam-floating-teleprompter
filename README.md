@@ -1,10 +1,13 @@
 # YapCam: Floating Voice Teleprompter (Browser Extension & OBS Studio Dock)
 
-Keep natural eye contact on Zoom, Google Meet, Microsoft Teams, Loom, YouTube Studio, and OBS Studio without installing bulky desktop apps.
+Keep natural eye contact on Zoom, Google Meet, Microsoft Teams, PowerPoint, Google Slides, Keynote, Loom, YouTube Studio, and OBS Studio without installing bulky desktop apps.
 
-- **Browser Extension (Manifest V3):** [yapcam.cc/extension](https://yapcam.cc/extension) (Chrome, Firefox, Microsoft Edge, Opera)
+- **Firefox Add-ons (Live):** [Install for Firefox](https://addons.mozilla.org/addon/yapcam-teleprompter/)
+- **Microsoft Edge Add-ons (Live):** [Install for Microsoft Edge](https://microsoftedge.microsoft.com/addons/detail/kkjmeinplhmikledijgillgaoffeefap)
+- **Browser Extension Home (Manifest V3):** [yapcam.cc/extension](https://yapcam.cc/extension)
+- **Slide Notes to Teleprompter (PowerPoint, Google Slides, Keynote):** [yapcam.cc/slide-notes-teleprompter](https://yapcam.cc/slide-notes-teleprompter)
 - **OBS Studio Custom Browser Dock:** [yapcam.cc/obs-dock](https://yapcam.cc/obs-dock)
-- **Full Web Teleprompter & Webcam Recorder:** [yapcam.cc/teleprompter](https://yapcam.cc/teleprompter)
+- **Full Web Teleprompter & Webcam Recorder:** [yapcam.cc/teleprompter?mode=record](https://yapcam.cc/teleprompter?mode=record)
 - **iPhone & iPad 4K Voice-Following App:** [App Store](https://apps.apple.com/app/id6809358324)
 
 ## What is included
@@ -36,9 +39,9 @@ Produces store-specific Manifest V3 zips for Firefox, Chrome, Microsoft Edge, an
 
 MIT License (c) 2026 O-mega Enterprise, Inc. (YapCam, https://yapcam.cc)
 
-
 ## Free OBS Studio Dock & 56 Video Script Templates Pack (CC BY 4.0)
 
 - [Download OBS Teleprompter Dock + 56 Script Templates Bundle (ZIP)](https://github.com/founden-bot/yapcam-floating-teleprompter/releases/download/v1.0.0/yapcam-obs-teleprompter-and-script-pack.zip)
+- [Firefox Add-ons Store Listing (Live)](https://addons.mozilla.org/addon/yapcam-teleprompter/)
 - [Microsoft Edge Add-ons Store Listing (Live)](https://microsoftedge.microsoft.com/addons/detail/kkjmeinplhmikledijgillgaoffeefap)
-- [Free Web Teleprompter (No Login)](https://yapcam.cc/teleprompter) | [OBS Custom Browser Dock](https://yapcam.cc/obs-dock) | [YapCam Pro](https://yapcam.cc/pricing)
+- [Slide Notes to Teleprompter](https://yapcam.cc/slide-notes-teleprompter) | [Free Web Teleprompter (No Login)](https://yapcam.cc/teleprompter) | [OBS Custom Browser Dock](https://yapcam.cc/obs-dock) | [YapCam Pro](https://yapcam.cc/pricing)
