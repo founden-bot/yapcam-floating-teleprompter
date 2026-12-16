@@ -23,9 +23,13 @@ Keep natural eye contact on Zoom, Google Meet, Microsoft Teams, PowerPoint, Goog
 ### 2. OBS Studio Custom Browser Dock
 Open OBS Studio -> **Docks -> Custom Browser Docks...** and add:
 - **Dock Name:** `YapCam Teleprompter`
-- **URL:** `https://yapcam.cc/obs-dock` (optional query presets: `?wpm=150&size=26&mirror=1`)
+- **URL:** `https://yapcam.cc/dock` (optional query presets: `?wpm=150&size=26&mirror=1&lang=es`)
 
-Because Custom Browser Docks live in your OBS UI rather than your scene canvas, viewers on your stream or recording never see your script.
+Because Custom Browser Docks live in your OBS UI rather than your scene canvas, viewers on your stream or recording never see your script. OBS records the take itself (Start Recording).
+
+OBS's built-in browser has no microphone, so inside OBS the dock scrolls at the speed you set. Press **Follow Voice** in the dock to copy a link with your script, open it in Chrome or Edge, and the teleprompter floats over OBS and follows your voice while OBS keeps capturing only your camera.
+
+The dock speaks English, Spanish, Portuguese, German, French, Japanese, Italian, Korean, Turkish and Indonesian. Setup guides with OBS's own menu names in each language: [English](https://yapcam.cc/obs-dock) · [Español](https://yapcam.cc/obs-dock/es) · [Português](https://yapcam.cc/obs-dock/pt) · [Deutsch](https://yapcam.cc/obs-dock/de) · [Français](https://yapcam.cc/obs-dock/fr) · [日本語](https://yapcam.cc/obs-dock/ja) · [Italiano](https://yapcam.cc/obs-dock/it) · [한국어](https://yapcam.cc/obs-dock/ko) · [Türkçe](https://yapcam.cc/obs-dock/tr) · [Bahasa Indonesia](https://yapcam.cc/obs-dock/id)
 
 ## Build locally
 
@@ -45,3 +49,4 @@ MIT License (c) 2026 O-mega Enterprise, Inc. (YapCam, https://yapcam.cc)
 - [Firefox Add-ons Store Listing (Live)](https://addons.mozilla.org/addon/yapcam-teleprompter/)
 - [Microsoft Edge Add-ons Store Listing (Live)](https://microsoftedge.microsoft.com/addons/detail/kkjmeinplhmikledijgillgaoffeefap)
 - [Slide Notes to Teleprompter](https://yapcam.cc/slide-notes-teleprompter) | [Free Web Teleprompter (No Login)](https://yapcam.cc/teleprompter) | [OBS Custom Browser Dock](https://yapcam.cc/obs-dock) | [YapCam Pro](https://yapcam.cc/pricing)
+
