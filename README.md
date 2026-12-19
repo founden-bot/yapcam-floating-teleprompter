@@ -27,6 +27,8 @@ Open OBS Studio -> **Docks -> Custom Browser Docks...** and add:
 
 Because Custom Browser Docks live in your OBS UI rather than your scene canvas, viewers on your stream or recording never see your script. OBS records the take itself (Start Recording).
 
+Want the dock without a website, fully offline? [obs-teleprompter-dock](https://github.com/founden-bot/obs-teleprompter-dock) is the same speed-scroll dock as one MIT-licensed HTML file you load by its file address.
+
 OBS's built-in browser has no microphone, so inside OBS the dock scrolls at the speed you set. Press **Follow Voice** in the dock to copy a link with your script, open it in Chrome or Edge, and the teleprompter floats over OBS and follows your voice while OBS keeps capturing only your camera.
 
 The dock speaks English, Spanish, Portuguese, German, French, Japanese, Italian, Korean, Turkish and Indonesian. Setup guides with OBS's own menu names in each language: [English](https://yapcam.cc/obs-dock) · [Español](https://yapcam.cc/obs-dock/es) · [Português](https://yapcam.cc/obs-dock/pt) · [Deutsch](https://yapcam.cc/obs-dock/de) · [Français](https://yapcam.cc/obs-dock/fr) · [日本語](https://yapcam.cc/obs-dock/ja) · [Italiano](https://yapcam.cc/obs-dock/it) · [한국어](https://yapcam.cc/obs-dock/ko) · [Türkçe](https://yapcam.cc/obs-dock/tr) · [Bahasa Indonesia](https://yapcam.cc/obs-dock/id)
