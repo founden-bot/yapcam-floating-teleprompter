@@ -29,7 +29,13 @@ Because Custom Browser Docks live in your OBS UI rather than your scene canvas, 
 
 Want the dock without a website, fully offline? [obs-teleprompter-dock](https://github.com/founden-bot/obs-teleprompter-dock) is the same speed-scroll dock as one MIT-licensed HTML file you load by its file address.
 
-OBS's built-in browser has no microphone, so inside OBS the dock scrolls at the speed you set. Press **Follow Voice** in the dock to copy a link with your script, open it in Chrome or Edge, and the teleprompter floats over OBS and follows your voice while OBS keeps capturing only your camera.
+**Hands-free, with the microphone OBS records.** The dock can talk to the WebSocket server that ships inside OBS Studio (28 and newer). Turn it on once under **Tools -> WebSocket Server Settings**, press **Follow Voice** in the dock and paste the server password. From then on:
+
+- pressing **Record** in OBS starts the script, and stopping the recording stops it;
+- the script moves while you speak and waits when you pause;
+- one press takes you back to where the last take began.
+
+The password stays in the dock on your computer, and no sound leaves OBS: the dock only learns how loud the microphone is. It moves at the words per minute you set. Prefer word-by-word following? Let your phone or your normal browser listen: the script in OBS then follows what you say, and catches up when you skip. Voice is free 3 times a week (half an hour each) and unlimited with [Web Pro](https://yapcam.cc/pricing); scrolling at a set speed is free without limits.
 
 The dock speaks English, Spanish, Portuguese, German, French, Japanese, Italian, Korean, Turkish and Indonesian. Setup guides with OBS's own menu names in each language: [English](https://yapcam.cc/obs-dock) · [Español](https://yapcam.cc/obs-dock/es) · [Português](https://yapcam.cc/obs-dock/pt) · [Deutsch](https://yapcam.cc/obs-dock/de) · [Français](https://yapcam.cc/obs-dock/fr) · [日本語](https://yapcam.cc/obs-dock/ja) · [Italiano](https://yapcam.cc/obs-dock/it) · [한국어](https://yapcam.cc/obs-dock/ko) · [Türkçe](https://yapcam.cc/obs-dock/tr) · [Bahasa Indonesia](https://yapcam.cc/obs-dock/id)
 
