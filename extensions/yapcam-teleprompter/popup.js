@@ -58,3 +58,13 @@ launchBtn.addEventListener("click", async () => {
     launchBtn.textContent = "Float Teleprompter on This Tab";
   }
 });
+
+// The script goes along to yapcam.cc behind the # of the address, which a browser never sends to a server.
+for (const link of document.querySelectorAll("a[data-script]")) {
+  const plain = link.href;
+  link.addEventListener("click", () => {
+    const script = scriptBox.value.trim();
+    const lib = globalThis.YapCamLib;
+    link.href = script && script.length <= lib.MAX_FRAGMENT_CHARS ? `${plain}#s=${lib.scriptToFragment(script)}` : plain;
+  });
+}

@@ -32,17 +32,22 @@
       <p id="err" class="err" role="alert" hidden></p>
 
       <p class="tip">
-        Tip: Highlight text on any page, right-click, and choose
-        <strong>Read in YapCam Teleprompter</strong>. Shortcut: <code>Alt+Shift+Y</code>.
+        Or highlight text on any page, right-click and choose <strong>Read in YapCam Teleprompter</strong>. Under
+        <strong>Edit</strong> the teleprompter opens Word, PowerPoint and text files.
+      </p>
+      <p class="tip">
+        <code>Alt+Shift+Y</code> shows or hides it, <code>Alt+Shift+P</code> plays or pauses. __SPEECH__
+        YapCam never receives your voice or your script.
       </p>
 
       <footer class="foot">
         <a
+          data-script
           href="https://yapcam.cc/teleprompter?mode=record&utm_source=browser-extension&utm_medium=__STORE__&utm_campaign=popup"
           target="_blank"
           rel="noopener"
         >
-          Webcam Recorder
+          Record
         </a>
         <a
           href="https://yapcam.cc/pricing?utm_source=browser-extension&utm_medium=__STORE__&utm_campaign=popup"
@@ -50,6 +55,14 @@
           rel="noopener"
         >
           Web Pro
+        </a>
+        <a
+          data-script
+          href="https://yapcam.cc/teleprompter?mode=float&utm_source=browser-extension&utm_medium=__STORE__&utm_campaign=popup"
+          target="_blank"
+          rel="noopener"
+        >
+          Float over apps
         </a>
         <a
           href="https://apps.apple.com/app/id6809358324"
@@ -60,6 +73,7 @@
         </a>
       </footer>
     </main>
+    <script src="lib.js"></script>
     <script src="popup.js"></script>
   </body>
 </html>

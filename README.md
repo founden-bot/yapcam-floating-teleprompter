@@ -14,11 +14,13 @@ Keep natural eye contact on Zoom, Google Meet, Microsoft Teams, PowerPoint, Goog
 
 ### 1. Manifest V3 Floating Teleprompter Extension (`extensions/yapcam-teleprompter/`)
 - **Floating Shadow-DOM overlay** pinned right beneath your webcam lens on any regular browser tab.
-- **Follow Voice** (browser Web Speech API word-tracking) plus smooth **Fixed Speed** scroll (60 to 260 WPM).
+- **Follow Voice** moves the script along as you speak and keeps your place when you skip a line (in browsers with speech recognition, such as Chrome and Edge), plus steady scroll from 60 to 260 WPM in every browser.
+- **Opens Word, PowerPoint and text files** (from 1.1.0). With PowerPoint, your speaker notes come in slide by slide.
+- **Works over a page in full screen** (from 1.1.0).
 - **Right-click any selection** on any webpage -> **Read in YapCam Teleprompter**.
 - **Mirror mode** (horizontal flip for beam-splitter glass teleprompters), resizable panel, adjustable opacity and font size.
-- **Keyboard shortcuts:** `Alt+Shift+Y` toggle, `Alt+Space` play/pause, `Alt+Up/Down` speed, `Esc` hide.
-- **Zero data collection:** scripts stay in `storage.local` on your device. Least-privilege permissions only (`activeTab`, `scripting`, `storage`, `contextMenus`).
+- **Keyboard shortcuts:** `Alt+Shift+Y` toggle, `Alt+Shift+P` play/pause, `Alt+Up/Down` speed, `Esc` hide.
+- **Your script stays with you:** it is kept in `storage.local` on your device, with no analytics. Follow Voice uses the browser's own speech recognition, which may use the browser maker's servers; YapCam receives neither the sound nor the words. Least-privilege permissions only (`activeTab`, `scripting`, `storage`, `contextMenus`).
 
 ### 2. OBS Studio Custom Browser Dock
 Open OBS Studio -> **Docks -> Custom Browser Docks...** and add:
@@ -42,10 +44,15 @@ The dock speaks English, Spanish, Portuguese, German, French, Japanese, Italian,
 ## Build locally
 
 ```bash
+cd apps/app && npm install && cd ../..
 node extensions/build-packages.mjs
 ```
 
 Produces store-specific Manifest V3 zips for Firefox, Chrome, Microsoft Edge, and Opera.
+
+## Changes
+
+**1.1.0:** Play scrolls long scripts again (in 1.0.0 the panel grew with the script, so nothing moved). Word, PowerPoint and text files, a choice of language for Follow Voice, full screen, and `Alt+Shift+P`. The stores follow as each one reviews it.
 
 ## License
 

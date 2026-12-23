@@ -3,18 +3,23 @@
   const HOST_ID = "yapcam-floating-teleprompter-host";
   const STORE_MEDIUM = "__STORE__";
   const ext = globalThis.browser || globalThis.chrome;
+  // The website's own code (voice listener, follow logic, file reader, script links), packed by build-packages.mjs.
+  const lib = globalThis.YapCamLib;
 
   const DEFAULT_SCRIPT =
     "Welcome back to the channel.\n\n" +
     "Place this window right underneath your webcam lens so your eyes stay locked on the viewer while you read.\n\n" +
-    "Press Space to start or pause scrolling, use the Up and Down arrows to adjust speed, or click Follow Voice to let the script move automatically as you speak.\n\n" +
-    "Click Edit anytime to paste your own script. Your script stays private in your browser.";
+    "Click Follow Voice and the script moves as you speak, or click Play to scroll at a steady speed.\n\n" +
+    "Click Edit to paste your own script or open a Word, PowerPoint or text file. Your script stays in your browser.";
 
+  // The popup and the right-click menu ask for the overlay; the keyboard shortcut shows or hides it.
+  const asked = globalThis.__yapcamShow === true;
+  globalThis.__yapcamShow = false;
   const existing = document.getElementById(HOST_ID);
   if (existing) {
-    const currentlyHidden = existing.style.display === "none";
-    existing.style.display = currentlyHidden ? "block" : "none";
-    if (currentlyHidden && ext && ext.storage && ext.storage.local) {
+    const show = asked || existing.style.display === "none";
+    existing.style.display = show ? "block" : "none";
+    if (show && ext && ext.storage && ext.storage.local) {
       ext.storage.local.get(["yapcam_script"]).then((data) => {
         if (data && typeof data.yapcam_script === "string" && existing.__yapcamSetScript) {
           existing.__yapcamSetScript(data.yapcam_script);
@@ -27,7 +32,7 @@
   const host = document.createElement("div");
   host.id = HOST_ID;
   host.style.cssText =
-    "position:fixed;top:12px;left:50%;transform:translateX(-50%);z-index:2147483647;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;";
+    "position:fixed;inset:auto;top:12px;left:50%;transform:translateX(-50%);z-index:2147483647;margin:0;border:0;padding:0;background:transparent;overflow:visible;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;";
 
   const shadow = host.attachShadow({ mode: "open" });
 
@@ -40,15 +45,15 @@
     opacity: 0.9,
     mirror: false,
     editing: false,
-    width: 580,
-    height: 220,
+    lang: "auto",
     wordIndex: 0,
   };
 
   let words = [];
   let rafId = null;
   let lastFrame = 0;
-  let recognition = null;
+  // After a scroll by hand the reader may be some way before or after the word the voice last reached.
+  let loose = false;
   let scrollAccum = 0;
 
   const style = document.createElement("style");
@@ -57,6 +62,9 @@
     .panel {
       width: 580px;
       max-width: calc(100vw - 24px);
+      /* A height of its own: without one the panel grows as long as the script and nothing is left to scroll. */
+      height: 320px;
+      max-height: calc(100vh - 24px);
       border-radius: 14px;
       background: rgba(15, 18, 25, 0.9);
       color: #f8fafc;
@@ -68,7 +76,7 @@
       backdrop-filter: blur(10px);
       resize: both;
       min-width: 340px;
-      min-height: 170px;
+      min-height: 210px;
     }
     .bar {
       display: flex;
@@ -143,10 +151,35 @@
     }
     .stage-wrap {
       position: relative;
-      flex: 1;
-      height: 190px;
+      flex: 1 1 0;
+      min-height: 0;
       overflow: hidden;
     }
+    .cue { color: rgba(139, 184, 255, 0.75); font-size: 0.6em; font-weight: 700; letter-spacing: 0.04em; }
+    .stage .word { cursor: pointer; }
+    .file-row {
+      display: none;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      padding: 6px 10px;
+      border-top: 1px solid rgba(255, 255, 255, 0.09);
+      font-size: 11.5px;
+      color: rgba(248, 250, 252, 0.8);
+    }
+    .file-row.open { display: flex; }
+    .panel.drop { border-color: #438CFF; }
+    select {
+      max-width: 118px;
+      font: 11px/1.3 -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+      color: #f8fafc;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 6px;
+      padding: 2px 4px;
+    }
+    select option { color: #0f1219; }
+    button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible { outline: 2px solid #8bb8ff; outline-offset: 1px; }
     .eyeline {
       position: absolute;
       top: 34%;
@@ -160,12 +193,14 @@
     .stage {
       height: 100%;
       overflow-y: auto;
-      padding: 44px 20px 120px 20px;
+      padding: 44px 20px 0 20px;
       line-height: 1.48;
       font-weight: 500;
       letter-spacing: -0.01em;
       scroll-behavior: auto;
     }
+    /* Room for the last line to reach the reading line, so a steady scroll takes as long as the words do. */
+    .stage::after { content: ""; display: block; height: 66%; }
     .stage::-webkit-scrollbar { width: 6px; }
     .stage::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.22); border-radius: 99px; }
     .stage.mirrored { transform: scaleX(-1); }
@@ -245,31 +280,38 @@
     <div class="bar" id="dragBar">
       <div class="brand"><span class="dot" id="liveDot"></span>YapCam</div>
       <div class="controls">
-        <button class="primary" id="playBtn" title="Space">Play</button>
+        <button class="primary" id="playBtn" title="Play or pause (Alt+Shift+P)">Play</button>
         <button id="voiceBtn" title="Auto-scroll as you speak">Follow Voice</button>
-        <button class="icon-btn" id="slowerBtn" title="Slower (Down Arrow)">-</button>
+        <button class="icon-btn" id="slowerBtn" title="Slower (Alt+Down)" aria-label="Slower">-</button>
         <span class="meta" id="wpmLabel">145 wpm</span>
-        <button class="icon-btn" id="fasterBtn" title="Faster (Up Arrow)">+</button>
+        <button class="icon-btn" id="fasterBtn" title="Faster (Alt+Up)" aria-label="Faster">+</button>
         <button id="mirrorBtn" title="Mirror horizontally for glass rigs">Mirror</button>
         <button id="editBtn">Edit</button>
         <button id="resetBtn" title="Back to top">Reset</button>
-        <button class="icon-btn" id="closeBtn" title="Hide (Esc)">&times;</button>
+        <button class="icon-btn" id="closeBtn" title="Hide (Esc)" aria-label="Hide">&times;</button>
       </div>
     </div>
     <div class="stage-wrap">
       <div class="eyeline" id="eyeline"></div>
-      <div class="stage" id="stage"></div>
-      <textarea class="editor" id="editor" placeholder="Paste or type your video script here..."></textarea>
+      <div class="stage" id="stage" tabindex="0" role="region" aria-label="Script"></div>
+      <textarea class="editor" id="editor" aria-label="Your script" placeholder="Paste or type your script here, or drop a Word, PowerPoint or text file..."></textarea>
+    </div>
+    <div class="file-row" id="fileRow">
+      <button id="fileBtn">Open a Word, PowerPoint or text file</button>
+      <input type="file" id="fileInput" hidden />
+      <span id="fileParts"></span>
+      <span id="fileMeta" role="status"></span>
     </div>
     <div class="status-strip">
       <div class="sliders">
         <label class="mini">Size <input type="range" id="sizeRange" min="16" max="42" value="24" /></label>
         <label class="mini">Bg <input type="range" id="opacityRange" min="45" max="98" value="90" /></label>
-        <span id="readMeta"></span>
+        <select id="langSelect" aria-label="Language Follow Voice listens in"></select>
+        <span id="readMeta" role="status"></span>
       </div>
       <div class="links">
-        <a href="https://yapcam.cc/teleprompter?${utm}" target="_blank" rel="noopener">Webcam Recorder</a>
-        <a href="https://yapcam.cc/pricing?${utm}" target="_blank" rel="noopener">Web Pro</a>
+        <a id="recordLink" href="https://yapcam.cc/teleprompter?mode=record&${utm}" target="_blank" rel="noopener" title="Record yourself with this script on yapcam.cc">Record yourself</a>
+        <a id="floatLink" href="https://yapcam.cc/teleprompter?mode=float&${utm}" target="_blank" rel="noopener" title="Read this script on yapcam.cc in a window that stays above Zoom and other apps">Float over any app</a>
         <a href="https://apps.apple.com/app/id6809358324" target="_blank" rel="noopener">iPhone App</a>
       </div>
     </div>
@@ -278,6 +320,30 @@
   shadow.appendChild(style);
   shadow.appendChild(panel);
   document.documentElement.appendChild(host);
+
+  // The browser's top layer keeps the script above a full-screen call or video and above the page's own pop-ups. While
+  // a part of the page is full screen only what is inside that part can be clicked, so the overlay moves in with it; a
+  // bare video or an embedded player takes nothing in, and the script is then shown above it.
+  function toTop() {
+    const full = document.fullscreenElement;
+    const home = full && !full.shadowRoot && !/^(VIDEO|IFRAME|CANVAS|IMG|EMBED|OBJECT)$/.test(full.tagName) ? full : document.documentElement;
+    if (host.parentNode !== home) {
+      const stage = shadow.getElementById("stage");
+      const at = stage.scrollTop;
+      home.appendChild(host);
+      stage.scrollTop = at;
+    }
+    if (typeof host.showPopover !== "function" || !host.isConnected) return;
+    try {
+      host.popover = "manual";
+      if (host.matches(":popover-open")) host.hidePopover();
+      host.showPopover();
+    } catch {
+      host.removeAttribute("popover"); // Stays a fixed panel.
+    }
+  }
+  toTop();
+  document.addEventListener("fullscreenchange", toTop);
 
   const $ = (id) => shadow.getElementById(id);
   const dragBar = $("dragBar");
@@ -297,10 +363,19 @@
   const sizeRange = $("sizeRange");
   const opacityRange = $("opacityRange");
   const readMeta = $("readMeta");
+  const langSelect = $("langSelect");
+  const fileRow = $("fileRow");
+  const fileInput = $("fileInput");
+  const fileParts = $("fileParts");
+  const fileMeta = $("fileMeta");
 
-  function normalizeWord(w) {
-    return w.toLowerCase().replace(/[^a-z0-9\u00c0-\u024f]/g, "");
+  for (const { value, label } of [{ value: "auto", label: "Script's language" }, ...lib.SPEECH_LANGUAGES]) {
+    const option = document.createElement("option");
+    option.value = value;
+    option.textContent = label;
+    langSelect.appendChild(option);
   }
+  fileInput.accept = lib.SCRIPT_FILE_ACCEPT;
 
   function updateReadMeta() {
     const count = words.length;
@@ -314,23 +389,27 @@
   function renderScript() {
     stage.innerHTML = "";
     words = [];
-    const paragraphs = state.script.split(/\n+/);
-    let idx = 0;
-    paragraphs.forEach((para, pIndex) => {
+    for (const line of state.script.split(/\n+/)) {
       const p = document.createElement("p");
-      p.style.margin = pIndex === 0 ? "0 0 0.85em 0" : "0 0 0.85em 0";
-      const tokens = para.trim().split(/\s+/).filter(Boolean);
-      tokens.forEach((tok, tIndex) => {
-        const span = document.createElement("span");
-        span.className = "word";
-        span.dataset.idx = String(idx);
-        span.textContent = tok + (tIndex < tokens.length - 1 ? " " : "");
-        p.appendChild(span);
-        words.push({ norm: normalizeWord(tok), el: span });
-        idx += 1;
-      });
-      stage.appendChild(p);
-    });
+      p.dir = "auto";
+      p.style.margin = "0 0 0.85em 0";
+      if (/^\s*\[[^\]]*\]\s*$/.test(line)) {
+        // A mark such as [SLIDE 2] is shown and never waited for.
+        p.className = "cue";
+        p.textContent = line.trim().slice(1, -1);
+      } else {
+        for (const { text, space } of lib.splitWords(line)) {
+          const span = document.createElement("span");
+          span.className = "word";
+          span.dataset.idx = String(words.length);
+          span.textContent = text;
+          p.appendChild(span);
+          if (space) p.appendChild(document.createTextNode(" "));
+          words.push({ text, key: lib.normalizeWord(text), el: span });
+        }
+      }
+      if (p.textContent.trim()) stage.appendChild(p);
+    }
     stage.style.fontSize = `${state.fontSize}px`;
     stage.classList.toggle("mirrored", state.mirror);
     updateReadMeta();
@@ -338,7 +417,7 @@
   }
 
   function highlightWord(newIdx, shouldScroll) {
-    state.wordIndex = Math.max(0, Math.min(newIdx, Math.max(0, words.length - 1)));
+    state.wordIndex = Math.max(0, Math.min(newIdx, words.length));
     for (let i = 0; i < words.length; i++) {
       const el = words[i].el;
       if (i < state.wordIndex) {
@@ -349,8 +428,9 @@
         el.className = "word";
       }
     }
-    if (shouldScroll && words[state.wordIndex]) {
-      const el = words[state.wordIndex].el;
+    const word = words[Math.min(state.wordIndex, words.length - 1)];
+    if (shouldScroll && word) {
+      const el = word.el;
       const targetTop = Math.max(0, el.offsetTop - stage.clientHeight * 0.32);
       stage.scrollTo({ top: targetTop, behavior: "smooth" });
     }
@@ -364,6 +444,7 @@
     mirrorBtn.classList.toggle("active", state.mirror);
     sizeRange.value = String(state.fontSize);
     opacityRange.value = String(Math.round(state.opacity * 100));
+    langSelect.value = state.lang;
     updateReadMeta();
   }
 
@@ -377,6 +458,7 @@
           fontSize: state.fontSize,
           opacity: state.opacity,
           mirror: state.mirror,
+          lang: state.lang,
         },
       })
       .catch(() => {});
@@ -428,88 +510,75 @@
     rafId = requestAnimationFrame(tickScroll);
   }
 
+  const PROBLEMS = {
+    unsupported: "This browser cannot listen. Use Play for a steady scroll.",
+    blocked: "The microphone is blocked on this page. Allow it in the address bar, or use Play.",
+    "no-mic": "No microphone was found. Use Play for a steady scroll.",
+    failed: "The browser's speech service did not answer. Use Play for a steady scroll.",
+  };
+
+  const listener = new lib.SpeechListener({
+    heard(text) {
+      const next = lib.followVoice(lib.spokenWords(text), words, state.wordIndex, loose ? 60 : undefined);
+      if (next === null || next === state.wordIndex) return;
+      loose = false;
+      highlightWord(next, true);
+      if (next >= words.length) stopVoice();
+    },
+    listening(onDevice) {
+      readMeta.textContent = onDevice ? "Listening on this computer" : "Listening through your browser's speech service";
+    },
+    problem(problem) {
+      stopVoice();
+      readMeta.textContent = PROBLEMS[problem];
+    },
+  });
+
   function stopVoice() {
+    const was = state.voiceActive;
     state.voiceActive = false;
+    listener.stop();
     voiceBtn.classList.remove("active");
     voiceBtn.textContent = "Follow Voice";
+    voiceBtn.setAttribute("aria-pressed", "false");
     liveDot.classList.toggle("live", state.playing);
-    if (recognition) {
-      try {
-        recognition.onend = null;
-        recognition.stop();
-      } catch {}
-      recognition = null;
-    }
+    if (was) updateReadMeta();
     highlightWord(state.wordIndex, false);
   }
 
-  function toggleVoice() {
+  /** The language asked for, or the one the script is written in, in the reader's own region where the browser names it. */
+  async function scriptLanguage() {
+    if (state.lang !== "auto") return state.lang;
+    let found = "";
+    try {
+      const guess = await ext.i18n.detectLanguage(state.script.slice(0, 4000));
+      const top = guess.languages && guess.languages[0];
+      if (top && top.language !== "und" && (guess.isReliable || top.percentage >= 70)) found = top.language;
+    } catch {
+      // No detector in this browser: its own language it is.
+    }
+    const own = navigator.languages || [navigator.language || "en-US"];
+    if (!found) return own[0];
+    return own.find((tag) => tag.includes("-") && tag.slice(0, 2).toLowerCase() === found.slice(0, 2).toLowerCase()) || lib.languageFor(found);
+  }
+
+  async function toggleVoice() {
     if (state.editing) toggleEdit(false);
     if (state.voiceActive) {
       stopVoice();
       return;
     }
-    const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
-    if (!SR) {
-      readMeta.textContent = "Voice follow works in Chrome/Edge; using smooth scroll";
-      togglePlay();
-      return;
-    }
     stopAutoScroll();
-    try {
-      const rec = new SR();
-      rec.continuous = true;
-      rec.interimResults = true;
-      rec.lang = navigator.language || "en-US";
-      rec.onresult = (event) => {
-        let spokenText = "";
-        for (let i = event.resultIndex; i < event.results.length; i++) {
-          spokenText += " " + event.results[i][0].transcript;
-        }
-        const spokenWords = spokenText
-          .trim()
-          .split(/\s+/)
-          .map(normalizeWord)
-          .filter((w) => w.length >= 2);
-        if (!spokenWords.length) return;
-        const tail = spokenWords.slice(-3);
-        const searchEnd = Math.min(words.length, state.wordIndex + 22);
-        for (let w = tail.length - 1; w >= 0; w--) {
-          const target = tail[w];
-          for (let j = state.wordIndex; j < searchEnd; j++) {
-            if (words[j].norm && words[j].norm === target) {
-              highlightWord(j + 1, true);
-              return;
-            }
-          }
-        }
-      };
-      rec.onerror = (e) => {
-        if (e && (e.error === "not-allowed" || e.error === "service-not-allowed")) {
-          readMeta.textContent = "Mic permission blocked on this tab; use Play for timed scroll";
-          stopVoice();
-        }
-      };
-      rec.onend = () => {
-        if (state.voiceActive) {
-          try {
-            rec.start();
-          } catch {
-            stopVoice();
-          }
-        }
-      };
-      rec.start();
-      recognition = rec;
-      state.voiceActive = true;
-      voiceBtn.classList.add("active");
-      voiceBtn.textContent = "Listening";
-      liveDot.classList.add("live");
-      highlightWord(state.wordIndex, true);
-    } catch {
-      readMeta.textContent = "Could not start mic; use Play for smooth scroll";
-      stopVoice();
-    }
+    if (state.wordIndex >= words.length) state.wordIndex = 0;
+    state.voiceActive = true;
+    voiceBtn.classList.add("active");
+    voiceBtn.textContent = "Listening";
+    voiceBtn.setAttribute("aria-pressed", "true");
+    liveDot.classList.add("live");
+    readMeta.textContent = "Allow the microphone to begin";
+    highlightWord(state.wordIndex, true);
+    const language = await scriptLanguage();
+    if (state.voiceActive) listener.start(language);
   }
 
   function toggleEdit(force) {
@@ -520,6 +589,9 @@
       stopVoice();
       editor.value = state.script;
       editor.classList.add("open");
+      fileRow.classList.add("open");
+      fileParts.textContent = "";
+      fileMeta.textContent = "";
       stage.classList.add("hidden");
       eyeline.style.display = "none";
       editBtn.textContent = "Done";
@@ -529,6 +601,7 @@
       const cleaned = editor.value.trim();
       if (cleaned) state.script = cleaned;
       editor.classList.remove("open");
+      fileRow.classList.remove("open");
       stage.classList.remove("hidden");
       eyeline.style.display = "block";
       editBtn.textContent = "Edit";
@@ -538,6 +611,102 @@
       saveState();
     }
   }
+
+  // ---- A script from a file ----
+
+  async function openFile(file) {
+    if (!file) return;
+    if (!state.editing) toggleEdit(true);
+    fileParts.textContent = "";
+    fileMeta.textContent = "Reading the file...";
+    try {
+      const { title, parts } = await lib.readScriptFile(file);
+      const use = (part) => {
+        editor.value = part.text;
+        editor.scrollTop = 0;
+        for (const button of fileParts.children) button.classList.toggle("active", button.textContent === part.label);
+        fileMeta.textContent = part.cut ? `${title}: too long, the first part is here` : title;
+      };
+      if (parts.length > 1) {
+        for (const part of parts) {
+          const button = document.createElement("button");
+          button.textContent = part.label;
+          button.style.marginRight = "4px";
+          button.addEventListener("click", () => use(part));
+          fileParts.appendChild(button);
+        }
+      }
+      use(parts[0]);
+    } catch (error) {
+      fileMeta.textContent = error && error.name === "ScriptFileError" ? error.message : lib.SCRIPT_FILE_PROBLEMS.broken;
+    }
+  }
+
+  $("fileBtn").addEventListener("click", () => fileInput.click());
+  fileInput.addEventListener("change", () => {
+    void openFile(fileInput.files && fileInput.files[0]);
+    fileInput.value = "";
+  });
+  const carriesFile = (e) => Boolean(e.dataTransfer && [...e.dataTransfer.types].includes("Files"));
+  panel.addEventListener("dragover", (e) => {
+    if (!carriesFile(e)) return;
+    e.preventDefault();
+    e.stopPropagation();
+    panel.classList.add("drop");
+  });
+  panel.addEventListener("dragleave", () => panel.classList.remove("drop"));
+  panel.addEventListener("drop", (e) => {
+    if (!carriesFile(e)) return;
+    e.preventDefault();
+    e.stopPropagation();
+    panel.classList.remove("drop");
+    void openFile(e.dataTransfer.files[0]);
+  });
+
+  // ---- The same script on yapcam.cc ----
+
+  /** The script travels behind the # of the address, which a browser never sends to a server. */
+  for (const link of [$("recordLink"), $("floatLink")]) {
+    const plain = link.href;
+    const carry = () => {
+      const script = (state.editing ? editor.value : state.script).trim();
+      link.href = script && script !== DEFAULT_SCRIPT && script.length <= lib.MAX_FRAGMENT_CHARS ? `${plain}#s=${lib.scriptToFragment(script)}` : plain;
+    };
+    for (const event of ["pointerdown", "focus", "mouseenter"]) link.addEventListener(event, carry);
+    link.addEventListener("click", () => {
+      carry();
+      stopAutoScroll();
+      stopVoice();
+    });
+  }
+
+  // ---- Reading on from another place ----
+
+  stage.addEventListener("click", (e) => {
+    const word = e.target.closest && e.target.closest(".word");
+    if (!word) return;
+    loose = false;
+    highlightWord(Number(word.dataset.idx), true);
+  });
+  let settled = null;
+  const scrolledByHand = () => {
+    if (!state.voiceActive) return;
+    clearTimeout(settled);
+    settled = setTimeout(() => {
+      const line = stage.scrollTop + stage.clientHeight * 0.3;
+      const at = words.findIndex((word) => word.el.offsetTop + word.el.offsetHeight > line);
+      if (at < 0) return;
+      loose = true;
+      highlightWord(at, false);
+    }, 250);
+  };
+  stage.addEventListener("wheel", scrolledByHand, { passive: true });
+  stage.addEventListener("touchmove", scrolledByHand, { passive: true });
+  langSelect.addEventListener("change", async () => {
+    state.lang = langSelect.value;
+    saveState();
+    if (state.voiceActive) listener.start(await scriptLanguage());
+  });
 
   playBtn.addEventListener("click", togglePlay);
   voiceBtn.addEventListener("click", toggleVoice);
@@ -561,6 +730,7 @@
     stopAutoScroll();
     state.wordIndex = 0;
     stage.scrollTop = 0;
+    loose = false;
     highlightWord(0, false);
   });
   closeBtn.addEventListener("click", () => {
@@ -609,45 +779,48 @@
     dragging = false;
   });
 
-  // Keyboard shortcuts when overlay is visible and not typing in an input
-  window.addEventListener("keydown", (e) => {
+  // Keyboard shortcuts when the overlay is visible and nobody is typing. Play has a shortcut of its own in the manifest.
+  function onKey(e) {
     if (host.style.display === "none") return;
-    if (state.editing) return;
-    const active = document.activeElement;
-    if (
-      active &&
-      active !== host &&
-      (active.tagName === "INPUT" || active.tagName === "TEXTAREA" || active.isContentEditable)
-    ) {
-      return;
-    }
-    if (e.code === "Escape") {
+    if (e.code === "Escape" && !state.editing) {
       stopAutoScroll();
       stopVoice();
       host.style.display = "none";
-    } else if (e.code === "Space" && e.altKey) {
+    } else if (e.altKey && !state.editing && (e.code === "ArrowUp" || e.code === "ArrowDown")) {
       e.preventDefault();
-      togglePlay();
-    } else if (e.code === "ArrowUp" && e.altKey) {
-      e.preventDefault();
-      state.wpm = Math.min(260, state.wpm + 10);
-      applySettings();
-      saveState();
-    } else if (e.code === "ArrowDown" && e.altKey) {
-      e.preventDefault();
-      state.wpm = Math.max(60, state.wpm - 10);
+      state.wpm = Math.max(60, Math.min(260, state.wpm + (e.code === "ArrowUp" ? 10 : -10)));
       applySettings();
       saveState();
     }
+  }
+  window.addEventListener("keydown", (e) => {
+    const active = document.activeElement;
+    if (active && active !== host && (active.tagName === "INPUT" || active.tagName === "TEXTAREA" || active.isContentEditable)) return;
+    onKey(e);
   });
+  // What is typed in the overlay is the overlay's: the page's own shortcuts (a video's, a call's) never see it.
+  for (const event of ["keydown", "keyup", "keypress"]) {
+    shadow.addEventListener(event, (e) => {
+      if (event === "keydown") onKey(e);
+      e.stopPropagation();
+    });
+  }
 
   host.__yapcamSetScript = (text) => {
-    if (typeof text === "string" && text.trim()) {
+    if (typeof text === "string" && text.trim() && text.trim() !== state.script) {
+      if (state.editing) toggleEdit(false);
+      stopAutoScroll();
+      stopVoice();
       state.script = text.trim();
       state.wordIndex = 0;
       renderScript();
       stage.scrollTop = 0;
     }
+  };
+
+  host.__yapcamPlay = () => {
+    if (host.style.display === "none") host.style.display = "block";
+    togglePlay();
   };
 
   // Load saved script and prefs
@@ -663,6 +836,7 @@
           if (typeof data.yapcam_prefs.fontSize === "number") state.fontSize = data.yapcam_prefs.fontSize;
           if (typeof data.yapcam_prefs.opacity === "number") state.opacity = data.yapcam_prefs.opacity;
           if (typeof data.yapcam_prefs.mirror === "boolean") state.mirror = data.yapcam_prefs.mirror;
+          if (typeof data.yapcam_prefs.lang === "string") state.lang = data.yapcam_prefs.lang;
         }
         renderScript();
         applySettings();

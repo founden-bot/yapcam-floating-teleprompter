@@ -51,7 +51,9 @@ textarea {
   border: 1px solid #d1d5db;
   border-radius: 9px;
   padding: 9px 10px;
-  font: 12.5px/1.45 inherit;
+  font-family: inherit;
+  font-size: 12.5px;
+  line-height: 1.45;
   color: #111827;
   background: #f7f8fa;
   resize: vertical;
@@ -69,7 +71,10 @@ textarea:focus {
   padding: 10px 12px;
   background: #438cff;
   color: #ffffff;
-  font: 600 13px/1.2 inherit;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.2;
   cursor: pointer;
 }
 .primary:hover {
@@ -103,6 +108,7 @@ textarea:focus {
   gap: 8px;
 }
 .foot a {
+  white-space: nowrap;
   font-size: 12px;
   font-weight: 600;
   color: #438cff;

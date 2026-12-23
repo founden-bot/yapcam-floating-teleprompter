@@ -1,10 +1,10 @@
 #!/usr/bin/env node
 /**
  * Builds store-specific MV3 packages for YapCam Floating Voice Teleprompter:
- *   - .attachments/extension/yapcam-teleprompter-1.0.0-firefox.zip
- *   - .attachments/extension/yapcam-teleprompter-1.0.0-chrome.zip
- *   - .attachments/extension/yapcam-teleprompter-1.0.0-edge.zip
- *   - .attachments/extension/yapcam-teleprompter-1.0.0-opera.zip
+ * .attachments/extension/yapcam-teleprompter-<version>-<firefox|chrome|edge|opera>.zip
+ *
+ * lib.js is made here from the website's own files (LIB below), so the extension listens, follows the voice, reads script
+ * files and writes script links exactly as yapcam.cc does.
  *
  * Also generates PNG icons (16, 32, 48, 64, 128, 300) from apps/app/public/brand/icon.svg.
  */
@@ -20,7 +20,7 @@ const sharp = requireFromApp("sharp");
 const srcDir = path.join(root, "extensions/yapcam-teleprompter");
 const outDir = path.join(root, ".attachments/extension");
 const stageRoot = path.join(outDir, "stage");
-const version = "1.0.0";
+const version = "1.1.0";
 
 fs.mkdirSync(outDir, { recursive: true });
 fs.mkdirSync(path.join(srcDir, "icons"), { recursive: true });
@@ -71,12 +71,48 @@ const baseManifest = {
   commands: {
     "toggle-prompter": {
       suggested_key: { default: "Alt+Shift+Y" },
-      description: "Toggle the floating teleprompter overlay",
+      description: "Show or hide the floating teleprompter",
+    },
+    "play-pause": {
+      suggested_key: { default: "Alt+Shift+P" },
+      description: "Play or pause the scrolling",
     },
   },
 };
 
 const stores = ["firefox", "chrome", "edge", "opera"];
+const ts = requireFromApp("typescript");
+const LIB = ["script-timing", "voice-follow", "speech-listener", "script-file"];
+const modules = LIB.map((name) => {
+  const source = fs.readFileSync(path.join(root, "apps/app/src/lib", `${name}.ts`), "utf8");
+  const { outputText } = ts.transpileModule(source, {
+    compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022, removeComments: true },
+  });
+  return `"./${name}": (exports, require) => {\n${outputText}\n}`;
+});
+const lib = `/* YapCam: the teleprompter code of yapcam.cc (${LIB.join(", ")}), packed for the extension. */
+globalThis.YapCamLib ??= (() => {
+  const modules = {
+${modules.join(",\n")}
+  };
+  const made = {};
+  const require = (name) => {
+    if (!made[name]) modules[name]((made[name] = {}), require);
+    return made[name];
+  };
+  return Object.assign({}, ...Object.keys(modules).map(require));
+})();
+`;
+if (/require\("(?!\.\/(?:script-timing|voice-follow|speech-listener|script-file)")/.test(lib)) throw new Error("lib.js needs a file that is not packed: add it to LIB.");
+
+// Who turns the speech into words differs per browser, and the popup says it.
+const SPEECH = {
+  chrome: "Follow Voice listens through Chrome, which turns speech into words on Google's servers unless it has your language on this computer.",
+  edge: "Follow Voice listens through Edge, which turns speech into words on Microsoft's servers unless it has your language on this computer.",
+  firefox: "Firefox has no speech recognition, so Follow Voice works in Chrome and Edge; Play scrolls at a steady speed here.",
+  opera: "Follow Voice listens through your browser's own speech service where it has one; Play always works.",
+};
+
 const filesToCopy = ["background.js", "overlay.js", "popup.html", "popup.css", "popup.js"];
 
 for (const store of stores) {
@@ -104,9 +140,10 @@ for (const store of stores) {
 
   for (const file of filesToCopy) {
     let text = fs.readFileSync(path.join(srcDir, file), "utf8");
-    text = text.replaceAll("__STORE__", store);
+    text = text.replaceAll("__STORE__", store).replaceAll("__SPEECH__", SPEECH[store]);
     fs.writeFileSync(path.join(dir, file), text);
   }
+  fs.writeFileSync(path.join(dir, "lib.js"), lib);
   for (const size of [16, 32, 48, 64, 128]) {
     fs.copyFileSync(
       path.join(srcDir, "icons", `icon-${size}.png`),
@@ -121,5 +158,6 @@ for (const store of stores) {
   console.log(`Built ${path.basename(zipPath)} (${stat.size} bytes)`);
 }
 
-fs.rmSync(stageRoot, { recursive: true, force: true });
+// With --keep-stage the unpacked folders stay, for a test in a real browser.
+if (!process.argv.includes("--keep-stage")) fs.rmSync(stageRoot, { recursive: true, force: true });
 console.log("Done.");
