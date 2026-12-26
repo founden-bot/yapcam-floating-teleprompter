@@ -99,3 +99,9 @@ Updated December 2026 for 2027 YouTube creators, speakers, founders, and online 
 - [YapCam for Elgato Stream Deck](https://yapcam.cc/stream-deck) (hardware button controls for play, pause, pace, and mirror mode)
 - [Free Floating Teleprompter for Zoom, Meet & OBS](https://yapcam.cc/floating-teleprompter)
 - App Store localized hubs (iPhone, iPad & Apple Silicon Mac): [English](https://yapcam.cc/) · [Español](https://yapcam.cc/es) · [Português](https://yapcam.cc/pt) · [Français](https://yapcam.cc/fr) · [Italiano](https://yapcam.cc/it) · [Nederlands](https://yapcam.cc/nl) · [Deutsch](https://yapcam.cc/de) · [日本語](https://yapcam.cc/ja) · [Tiếng Việt](https://yapcam.cc/vi) · [Bahasa Indonesia](https://yapcam.cc/id) · [한국어](https://yapcam.cc/ko) · [Türkçe](https://yapcam.cc/tr)
+
+## January 2027 Creator Launch Offers (through Jan 31, 2027)
+
+- **Web Pro & OBS Voice (`START2027`, 25% off first payment):** Auto-applied at [yapcam.cc/pricing](https://yapcam.cc/pricing?utm_source=github&utm_medium=repo&utm_campaign=floating-v2027-2) (Web Pro Voice **$7.49 once**, Web Pro Lifetime **$36.75 once**, or 7-day $0-today free trial).
+- **OBS Studio Phone QR Unlock:** Inside the OBS Custom Browser Dock (`https://yapcam.cc/dock`), scan the Pro QR code with your phone to unlock via Apple Pay or Google Pay with zero card typing inside OBS.
+- **iPhone, iPad & Apple Silicon Mac App:** Redeem `START2027` for **1 month free** on YapCam Pro Yearly, or `JAN2027` for **2 weeks free** on Monthly at [yapcam.cc/new-year-video-scripts](https://yapcam.cc/new-year-video-scripts?utm_source=github&utm_medium=repo&utm_campaign=floating-v2027-2).
