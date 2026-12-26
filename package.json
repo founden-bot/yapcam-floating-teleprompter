@@ -1,0 +1,23 @@
+{
+  "name": "yapcam-obsidian",
+  "version": "1.0.0",
+  "description": "Read the note you are in from a teleprompter, with ready-made video scripts in six languages.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "lint": "eslint src",
+    "test": "node --test test/core.test.mjs"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "esbuild": "^0.28.2",
+    "eslint": "^9.39.5",
+    "eslint-plugin-obsidianmd": "^0.6.0",
+    "obsidian": "^1.16.0",
+    "playwright-core": "^1.66.1",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.77.0"
+  }
+}

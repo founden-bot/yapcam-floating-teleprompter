@@ -1,0 +1,859 @@
+{
+ "en": [
+  {
+   "id": "youtube-video",
+   "name": "Full YouTube video",
+   "script": "[The hook: one sentence that names the surprise or the problem.]\n\nIf you have ever [the problem], stay with me, because by the end of this video you will know [the result].\n\nI'm [your name], and [one line on why you know this].\n\nLet us start with [point one]. [Explain it in three or four short sentences.] Here is what that looks like: [a quick example].\n\nNow, [point two]. Most people [the common mistake]. Instead, [what to do], because [why it works].\n\nAnd finally, [point three]. This is the one that [why it matters most]. [Explain it, then show it.]\n\nSo, to recap: [point one], [point two] and [point three].\n\nIf this helped, [your one call to action]. And watch [your next video] next, because it picks up right where this one ends.",
+   "parts": [
+    "The hook: one sentence, the surprise or the problem, before any greeting. Most viewers who leave do it in the first ten seconds.",
+    "Name the viewer and the result. This is the promise the rest of the video keeps.",
+    "Who you are, in one line. Viewers need a reason to trust you, not your life story.",
+    "Point one, with an example. Examples are what people remember.",
+    "Point two, set against the common mistake. Contrast holds attention in the middle of a video, where it drops most.",
+    "Point three, your strongest, saved for last so the video ends high.",
+    "The recap: three points in one sentence, for everyone who skipped ahead.",
+    "One call to action and one next video, so they stay on your channel instead of the home page."
+   ]
+  },
+  {
+   "id": "channel-trailer",
+   "name": "Channel trailer",
+   "script": "Hi, I am [your name], and this channel is for [who it is for] who want to [their goal].\n\nEvery [day of the week], I post [what kind of video]: [an example topic], [another example topic], and [a third].\n\nNo fluff, just [what makes your videos different].\n\nIf that sounds like you, subscribe, and start with [your best video], which is linked right here.",
+   "parts": [
+    "Who you are and who the channel is for, in one sentence. A stranger decides in five seconds whether they are that person.",
+    "What they get and when: a schedule and three example topics make the promise concrete.",
+    "What makes your videos different, in a few words.",
+    "One action and one video to start with, so a new subscriber sees your best work next."
+   ]
+  },
+  {
+   "id": "short-form-hook",
+   "name": "Short-form hook",
+   "script": "Stop [the thing your viewer is doing wrong]. Seriously.\n\nHere is why it is costing you [what they lose].\n\nInstead, try this: [the one change].\n\nI did it for [how long], and [the result you got].\n\nSave this so you remember it next time.",
+   "parts": [
+    "Open with a command that stops the scroll: tell the viewer to stop doing something they probably do.",
+    "The cost in one line, so they have a reason to stay for the fix.",
+    "The one change. One tip per video; a second tip is a second video.",
+    "Your own result, with a number or a time if you have one.",
+    "Ask for a save rather than a follow: a save tells the app the video was worth keeping."
+   ]
+  },
+  {
+   "id": "linkedin-video",
+   "name": "LinkedIn video post",
+   "script": "[A claim from your own work that people in your field might argue with.]\n\nHere is what I mean. [The situation, in two sentences, from your own experience.]\n\nWhat I learned: [the lesson].\n\nSo now I [what you do differently], and [the result].\n\nIf you [someone in your audience's situation], [your one suggestion]. I'd like to hear how you handle it, so tell me in the comments.",
+   "parts": [
+    "A claim from your own work that people might argue with. Agreement does not stop a scroll.",
+    "The story behind it, briefly and in the first person.",
+    "The lesson, in one line.",
+    "What you do differently now, and what changed.",
+    "A suggestion and a real question. Comments are what carry a post further on LinkedIn."
+   ]
+  },
+  {
+   "id": "course-lesson",
+   "name": "Course lesson opener",
+   "script": "Welcome to lesson [number]. In the last lesson, you learned [the previous lesson's skill].\n\nToday, we build on that. By the end of this lesson, you will be able to [the new skill], on your own.\n\nThis matters because [how it gets them closer to their goal].\n\nIt takes about [time]. Have [what they need] ready, and let us begin.",
+   "parts": [
+    "Connect to the last lesson, so the student feels progress before you start.",
+    "Name the skill they will have at the end, as something they can do rather than something they will know.",
+    "Why it matters for their goal. Motivation is what carries a student through the middle of a lesson.",
+    "Time and materials, then begin."
+   ]
+  },
+  {
+   "id": "course-promo",
+   "name": "Course promo video",
+   "script": "[A question your future student is asking themselves right now.]\n\nIn this course, you'll go from [where they are] to [where they want to be], in [length or number of lessons].\n\nI'm [your name], and I've [your experience, in one line].\n\nYou'll learn [skill one], [skill two] and [skill three], by [how they learn: projects, exercises, examples].\n\nThis course is for you if [who it is for]. It's not for you if [who should skip it].\n\nEnroll now, and [what they can do by the end of the first lesson].",
+   "parts": [
+    "Open with the question your student is already asking, so they feel understood in the first second.",
+    "The transformation and how long it takes.",
+    "Your credibility, in one line.",
+    "Three skills and how they learn them. 'By painting along with me' sells better than a list of topics.",
+    "Who it is for and who it is not for. Turning some people away makes the right people trust you.",
+    "The call to enroll, with a quick win from the first lesson."
+   ]
+  },
+  {
+   "id": "real-estate-listing",
+   "name": "Real estate listing tour",
+   "script": "Welcome to [address or neighbourhood], a [number]-bedroom [type of home] that [the one thing that makes it special].\n\nLet us start in [first room]. [Two details a buyer will care about, such as the light, the space or what was renovated.]\n\nThrough here is [second room], where [what life looks like in this room].\n\nUpstairs, [the bedrooms and bathrooms, in one sentence], and the main bedroom has [its best feature].\n\nOutside, [the garden, the view or the parking]. And you are [how far] from [schools, transport or the town centre].\n\nIt is listed at [price]. If you would like to see it in person, [how to book a viewing].",
+   "parts": [
+    "The headline: where, what, and the one thing that makes it special.",
+    "The first room, with two concrete details. Details sell; adjectives do not.",
+    "The next room, described as the life a buyer would live there.",
+    "Bedrooms and bathrooms together, then the best of them.",
+    "Outside and the location, the two things a buyer can never change.",
+    "Price and how to book a viewing. Hiding the price loses the serious buyers."
+   ]
+  },
+  {
+   "id": "agent-intro",
+   "name": "Real estate agent introduction",
+   "script": "If you are thinking of selling in [your area], this minute is for you.\n\nI am [your name], and I only work in [neighbourhoods or town]. I know [a detail only a local would know].\n\nWhen you sell with me, we start by [step one]. Then [step two]. And every [how often], I tell you [what you report].\n\nWhat I do not do is [a common practice you refuse].\n\nIf you would like to know what your home would sell for, send me the address. You will have an answer within [how long], with no obligation.",
+   "parts": [
+    "Who this is for, and where. Everyone else can scroll on.",
+    "Your area, with one detail that proves it.",
+    "What working with you looks like: two steps and one habit.",
+    "What you refuse to do. People remember it longer than another promise.",
+    "The question a seller already has, and a deadline you can keep."
+   ]
+  },
+  {
+   "id": "cold-video-outreach",
+   "name": "30-second sales outreach video",
+   "script": "Hi [first name], I just spent two minutes on [their page, product or post] and noticed [specific observation].\n\nMost teams in [their space] hit that exact snag because [short root cause].\n\nWe helped [similar customer] fix it and get [one concrete result] in [timeframe].\n\nHappy to send over a two-minute breakdown tailored to [their company], no call needed. Worth a look?",
+   "parts": [
+    "Prove the video was recorded for them in the first five seconds.",
+    "Name the underlying bottleneck concisely without lecturing.",
+    "Give one relevant proof point in a single sentence.",
+    "Close with a zero-pressure async offer instead of pushing for a calendar link."
+   ]
+  },
+  {
+   "id": "sales-follow-up",
+   "name": "Follow-up video after a sales call",
+   "script": "Hi [first name], thank you for the call on [day]. Here is the short version in one minute, in case you want to show it to [the person who decides].\n\nYou told me that [the problem, in their words], and that it costs you [what it costs].\n\nWhat I suggest is [the offer, in one sentence]. I would start with [the first step], which takes [how long].\n\nOne question was still open: [the question]. The answer is [a clear answer].\n\nThe next step is [one action], by [date]. If something does not fit, tell me and we will change it.",
+   "parts": [
+    "Thank them, and say who else the video is for.",
+    "Their problem in their own words. It shows you listened.",
+    "The offer, and where it starts.",
+    "The open question, answered straight.",
+    "One action with a date, and room to say no."
+   ]
+  },
+  {
+   "id": "about-me-video",
+   "name": "Introduce yourself video",
+   "script": "Hi, I'm [your name], and I help [who you help] [do what].\n\n[One sentence about how you got here, or why you care about this.]\n\nWhat I do is [what you actually do, in plain words]. People usually come to me when [the moment they need you].\n\nThe thing I'm proudest of is [one result or story, specific].\n\nOutside of work, [one human detail people remember].\n\nIf [the problem you solve] sounds familiar, [the one next step, such as booking a call].",
+   "parts": [
+    "Your name and who you help, in one sentence. That is what a visitor needs to know to keep watching.",
+    "Why you do it. One sentence of story makes the rest believable.",
+    "What you do, in plain words, and the moment people come to you, so they recognise themselves.",
+    "One specific result. A number or a short story beats a list of skills.",
+    "One human detail. It is what people remember and mention when they meet you.",
+    "The one next step, said out loud."
+   ]
+  }
+ ],
+ "es": [
+  {
+   "id": "youtube-video",
+   "name": "Video de YouTube",
+   "script": "[El gancho: una frase con la sorpresa o el problema.]\n\nSi alguna vez [el problema de tu espectador], quédate, porque al final de este video vas a saber [el resultado].\n\nSoy [tu nombre] y [por qué sabes de esto, en una línea].\n\nEmpecemos por [punto uno]. [Explícalo en tres o cuatro frases cortas.] Se ve así: [un ejemplo rápido].\n\nAhora, [punto dos]. Casi todo el mundo [el error habitual]. En vez de eso, [qué hacer], porque [por qué funciona].\n\nY por último, [punto tres]. Este es el que [por qué es el más importante]. [Explícalo y enséñalo.]\n\nEn resumen: [punto uno], [punto dos] y [punto tres].\n\nSi te ha servido, [una sola acción]. Y mira ahora [tu siguiente video], porque sigue justo donde termina este.",
+   "parts": [
+    "El gancho: una sola frase, antes de cualquier saludo.",
+    "A quién le hablas y qué se lleva. Es la promesa que cumple el resto del video.",
+    "Quién eres, en una línea.",
+    "El primer punto, con un ejemplo. Lo que se recuerda es el ejemplo.",
+    "El segundo punto, frente al error habitual. El contraste mantiene la atención a mitad del video.",
+    "El tercero, el más fuerte, guardado para el final.",
+    "El resumen en una frase, para quien se saltó algo.",
+    "Una acción y un video siguiente. Nada más."
+   ]
+  },
+  {
+   "id": "channel-trailer",
+   "name": "Tráiler del canal",
+   "script": "Si [lo que tu espectador quiere conseguir], estás en el canal correcto.\n\nSoy [tu nombre] y cada [día de publicación] subo un video sobre [tu tema], sin [lo que a tu público le molesta de otros canales].\n\nAquí vas a encontrar [tipo de video uno], [tipo de video dos] y [tipo de video tres].\n\nEmpecé este canal porque [tu motivo, en una frase].\n\nSi es lo que buscabas, suscríbete y empieza por [el video que recomiendas]. Nos vemos el [día de publicación].",
+   "parts": [
+    "Lo que quiere tu espectador, antes que tu nombre. Así sabe enseguida si se queda.",
+    "Quién eres, qué publicas y qué día. La promesa es concreta y se puede cumplir.",
+    "Tres tipos de video, para que se imagine el canal entero.",
+    "Un motivo personal. Una frase basta.",
+    "Una sola acción y un video por el que empezar."
+   ]
+  },
+  {
+   "id": "short-form-hook",
+   "name": "Reel, TikTok o Short",
+   "script": "Deja de [lo que tu público hace mal].\n\nYa sé que [por qué lo hacen]. Yo también lo hacía.\n\nPero mira: [el cambio, en una frase].\n\nHaz esto: [paso uno], [paso dos] y [paso tres].\n\nPruébalo hoy y cuéntame [una pregunta fácil de responder].",
+   "parts": [
+    "El gancho es una orden. Corta la inercia de seguir deslizando.",
+    "Das la razón al espectador antes de llevarle la contraria.",
+    "La idea entera en una frase. Si solo se queda con esto, ya valió.",
+    "Tres pasos cortos. En pantalla, uno por plano.",
+    "Una pregunta que se contesta en dos palabras."
+   ]
+  },
+  {
+   "id": "linkedin-video",
+   "name": "Video para LinkedIn",
+   "script": "Hace [tiempo] cometimos un error que nos costó [lo que costó].\n\nPensábamos que [lo que creías]. En realidad, [lo que pasaba].\n\nNos dimos cuenta cuando [el momento concreto].\n\nDesde entonces hacemos [el cambio], y [el resultado, con un número si lo tienes].\n\nSi estás en [la situación de tu lector], empieza por [el primer paso].\n\n¿Tú cómo lo resuelves en tu equipo?",
+   "parts": [
+    "Un error con su precio. Es lo contrario de presumir, y por eso se escucha.",
+    "Lo que creías frente a lo que pasaba.",
+    "El momento exacto. Un detalle real vale más que tres consejos.",
+    "Qué cambió y qué consiguió. Da solo números que puedas demostrar.",
+    "Un paso que tu lector puede dar esta semana.",
+    "Una pregunta de verdad, que invite a comentar."
+   ]
+  },
+  {
+   "id": "course-lesson",
+   "name": "Lección o video educativo",
+   "script": "Al terminar esta lección vas a poder [lo que sabrá hacer].\n\nPara eso necesitas [lo que hay que tener a mano]. Si no lo tienes, pausa el video y vuelve.\n\nLa idea principal es esta: [la idea, en una frase].\n\nVamos con un ejemplo. [El ejemplo, paso a paso, en frases cortas.]\n\nUn error muy común es [el error]. Lo vas a notar porque [la señal]. Se arregla así: [la solución].\n\nAhora te toca a ti: [el ejercicio, con un tiempo].\n\nEn la próxima lección usamos lo que acabas de hacer para [el siguiente paso].",
+   "parts": [
+    "El objetivo, como algo que se puede hacer y comprobar.",
+    "Lo que hay que preparar, antes de empezar y no a mitad.",
+    "Una sola idea por lección.",
+    "El ejemplo ocupa la mayor parte del video. Enséñalo mientras lo dices.",
+    "El error y la señal para reconocerlo.",
+    "Un ejercicio con tiempo, para que lo haga ahora.",
+    "El puente a la siguiente lección."
+   ]
+  },
+  {
+   "id": "course-promo",
+   "name": "Presentación de un curso",
+   "script": "¿Quieres [el resultado que busca tu alumno], pero [lo que le frena]?\n\nSoy [tu nombre]. [Tu experiencia, en una línea.] En este curso te enseño a [lo que sabrá hacer], paso a paso.\n\nEmpezamos por [módulo uno]. Después verás [módulo dos], y terminarás con [el proyecto final].\n\nEs para ti si [a quién va dirigido]. No es para ti si [a quién no].\n\nCada lección dura [duración] y termina con [un ejercicio concreto].\n\nMira la primera lección gratis y decide si mi forma de explicar te sirve.",
+   "parts": [
+    "El deseo y el freno en la misma pregunta.",
+    "Quién enseña y qué sabrá hacer el alumno al terminar.",
+    "El recorrido en tres pasos, con un final que se puede enseñar.",
+    "Decir para quién no es da confianza a los demás.",
+    "Cuánto tiempo pide y qué se practica.",
+    "Una prueba sin riesgo, en lugar de prisa."
+   ]
+  },
+  {
+   "id": "real-estate-listing",
+   "name": "Visita a una propiedad",
+   "script": "[Lo mejor de la casa, en una frase], y está en [barrio].\n\nSoy [tu nombre], de [tu agencia], y te la enseño en un minuto.\n\nEntramos por [la entrada] y lo primero que notas es [un detalle que se ve].\n\nLa cocina [qué tiene de bueno]. Desde aquí [qué se ve o qué se hace].\n\nHay [número] habitaciones. La principal [un detalle], y esta de aquí sirve de [un uso concreto].\n\nEs una casa para [a quién le encaja], porque [el motivo].\n\nCuesta [precio]. Si quieres verla, escríbeme y te digo qué días hay visita.",
+   "parts": [
+    "Lo mejor y el barrio, en la primera frase. Es lo que decide si alguien sigue mirando.",
+    "Quién eres y cuánto va a durar.",
+    "Un detalle que la cámara enseña mientras lo dices.",
+    "La cocina, contada como un momento del día.",
+    "Las habitaciones con un uso, no con medidas.",
+    "A quién le encaja. Quien se reconoce, llama.",
+    "El precio y un solo paso siguiente."
+   ]
+  },
+  {
+   "id": "agent-intro",
+   "name": "Presentación de un agente inmobiliario",
+   "script": "Si estás pensando en vender en [tu zona], este minuto es para ti.\n\nSoy [tu nombre] y trabajo solo en [barrios o municipio]. Conozco [un detalle de la zona que solo sabe quien trabaja allí].\n\nCuando vendes conmigo, primero [paso uno]. Después [paso dos]. Y cada [frecuencia] te cuento [qué información recibes].\n\nLo que no hago es [una práctica habitual que rechazas].\n\nSi quieres saber en cuánto se vendería tu casa, mándame la dirección. Te contesto en [plazo], sin compromiso.",
+   "parts": [
+    "A quién le hablas y dónde. El resto puede dejar de mirar.",
+    "Tu zona, con un detalle que lo demuestre.",
+    "Cómo es trabajar contigo, en dos pasos y una rutina.",
+    "Lo que no haces. Se recuerda más que otra promesa.",
+    "Una pregunta que el vendedor ya tiene, y un plazo que cumples."
+   ]
+  },
+  {
+   "id": "cold-video-outreach",
+   "name": "Video de ventas para un cliente potencial",
+   "script": "Hola, [nombre]. He visto que [algo concreto y reciente de su empresa].\n\nTrabajo con [tipo de empresa parecida], y cuando pasa eso suele aparecer [un problema].\n\nCon [un cliente] lo resolvimos [cómo, en una frase], y [el resultado].\n\nNo sé si es tu caso. Si lo es, te enseño cómo lo hicimos en [duración].\n\nContéstame con un sí y te propongo dos horas.",
+   "parts": [
+    "El nombre y algo que solo sirve para esta empresa.",
+    "El problema que suele venir después. No acusas, describes.",
+    "Una prueba con un resultado que puedas demostrar.",
+    "Le das la salida fácil: quizá no es su caso.",
+    "Una respuesta de una palabra."
+   ]
+  },
+  {
+   "id": "sales-follow-up",
+   "name": "Seguimiento después de una reunión",
+   "script": "Hola, [nombre]. Gracias por la reunión de [día]. Te lo resumo en un minuto, por si quieres enseñárselo a [quien decide].\n\nMe contaste que [su problema, con sus palabras] y que eso te cuesta [lo que cuesta].\n\nLo que te propongo es [la propuesta, en una frase]. Empezaría por [el primer paso], que tarda [plazo].\n\nQuedó una duda: [la duda]. La respuesta es [la respuesta, clara].\n\nEl siguiente paso es [una sola acción], antes del [fecha]. Si algo no encaja, dímelo y lo cambiamos.",
+   "parts": [
+    "Gracias, y para quién más es el video.",
+    "Su problema con sus palabras. Demuestra que escuchaste.",
+    "La propuesta y por dónde se empieza.",
+    "La duda que quedó abierta, respondida sin rodeos.",
+    "Una acción con fecha, y permiso para decir que no encaja."
+   ]
+  },
+  {
+   "id": "about-me-video",
+   "name": "Presentación personal",
+   "script": "Hola, soy [tu nombre] y [lo que haces, como se lo dirías a un vecino].\n\nTrabajo sobre todo con [con quién], cuando [la situación en la que te llaman].\n\nUn ejemplo: [un caso, en dos o tres frases, con cómo terminó].\n\nLo que más me importa es [un valor, con una prueba de que lo cumples].\n\nFuera del trabajo, [un detalle tuyo].\n\nSi crees que puedo ayudarte, [cómo contactarte].",
+   "parts": [
+    "Tu nombre y lo que haces, sin el nombre del cargo.",
+    "Con quién y cuándo. Quien te necesita se reconoce.",
+    "Un ejemplo con final. Es la parte que se recuerda.",
+    "Un valor que se puede comprobar.",
+    "Un detalle humano, corto.",
+    "Un solo modo de contactarte."
+   ]
+  }
+ ],
+ "de": [
+  {
+   "id": "youtube-video",
+   "name": "YouTube-Video",
+   "script": "[Der Einstieg: ein Satz mit der Überraschung oder dem Problem.]\n\nWenn du auch schon [das Problem deines Publikums], bleib dran. Am Ende dieses Videos weißt du, [das Ergebnis].\n\nIch bin [dein Name], und [warum du dich damit auskennst, in einem Satz].\n\nFangen wir an mit [Punkt eins]. [Erkläre ihn in drei, vier kurzen Sätzen.] Das sieht dann so aus: [ein kurzes Beispiel].\n\nWeiter mit [Punkt zwei]. Die meisten [der übliche Fehler]. Besser ist: [was man stattdessen tut], weil [warum es funktioniert].\n\nUnd zum Schluss [Punkt drei]. Der ist der wichtigste, denn [warum]. [Erkläre ihn und zeig ihn.]\n\nAlso noch einmal kurz: [Punkt eins], [Punkt zwei] und [Punkt drei].\n\nWenn dir das geholfen hat, [eine einzige Bitte]. Und schau dir als Nächstes [dein nächstes Video] an, das macht genau hier weiter.",
+   "parts": [
+    "Der Einstieg: ein Satz, noch vor jeder Begrüßung.",
+    "Wen du ansprichst und was am Ende dabei herauskommt.",
+    "Wer du bist, in einem Satz.",
+    "Punkt eins mit Beispiel. Das Beispiel bleibt hängen.",
+    "Punkt zwei als Gegensatz zum üblichen Fehler. Das hält die Mitte des Videos spannend.",
+    "Punkt drei, dein stärkster, steht am Ende.",
+    "Die Zusammenfassung in einem Satz, für alle, die gesprungen sind.",
+    "Eine Bitte und ein nächstes Video."
+   ]
+  },
+  {
+   "id": "channel-trailer",
+   "name": "Kanaltrailer",
+   "script": "Wenn du [was dein Publikum erreichen will], bist du hier richtig.\n\nIch bin [dein Name], und jeden [Tag] kommt ein neues Video über [dein Thema], ohne [was an anderen Kanälen nervt].\n\nHier findest du [Videoart eins], [Videoart zwei] und [Videoart drei].\n\nIch habe den Kanal gestartet, weil [dein Grund, in einem Satz].\n\nWenn das passt, abonniere den Kanal und fang mit [deine Empfehlung] an. Bis [Tag].",
+   "parts": [
+    "Das Ziel deines Publikums kommt vor deinem Namen.",
+    "Wer du bist, was kommt und an welchem Tag.",
+    "Drei Videoarten, damit man sich den Kanal vorstellen kann.",
+    "Ein persönlicher Grund. Ein Satz reicht.",
+    "Eine Bitte und ein Video für den Anfang."
+   ]
+  },
+  {
+   "id": "short-form-hook",
+   "name": "Reel, TikTok oder Short",
+   "script": "Hör auf, [was dein Publikum falsch macht].\n\nIch weiß, [warum es alle so machen]. Hab ich auch gemacht.\n\nAber schau mal: [die Änderung, in einem Satz].\n\nMach es so: [Schritt eins], [Schritt zwei], [Schritt drei].\n\nProbier es heute aus und schreib mir, [eine Frage, die man schnell beantwortet].",
+   "parts": [
+    "Der Einstieg ist eine Aufforderung. Er stoppt das Weiterwischen.",
+    "Du gibst erst recht und widersprichst dann.",
+    "Die ganze Idee in einem Satz.",
+    "Drei kurze Schritte, im Bild je eine Einstellung.",
+    "Eine Frage, auf die zwei Wörter reichen."
+   ]
+  },
+  {
+   "id": "linkedin-video",
+   "name": "LinkedIn-Video",
+   "script": "Vor [Zeitraum] haben wir einen Fehler gemacht, der uns [was er gekostet hat] gekostet hat.\n\nWir dachten, [eure Annahme]. In Wirklichkeit [was los war].\n\nGemerkt haben wir es, als [der genaue Moment].\n\nSeitdem [die Änderung], und [das Ergebnis, mit einer Zahl, wenn du eine hast].\n\nWenn du gerade [die Lage deiner Leser], fang mit [der erste Schritt] an.\n\nWie macht ihr das im Team?",
+   "parts": [
+    "Ein Fehler mit seinem Preis. Das Gegenteil von Eigenlob, deshalb hört man zu.",
+    "Eure Annahme und was wirklich los war.",
+    "Der genaue Moment. Ein echtes Detail wiegt mehr als drei Tipps.",
+    "Was sich geändert hat. Nenne nur Zahlen, die du belegen kannst.",
+    "Ein Schritt, der diese Woche machbar ist.",
+    "Eine echte Frage, die Antworten einlädt."
+   ]
+  },
+  {
+   "id": "course-lesson",
+   "name": "Lernvideo oder Kurslektion",
+   "script": "Nach dieser Lektion kannst du [was man danach kann].\n\nDu brauchst dafür [was man bereitlegt]. Wenn dir etwas fehlt, halte das Video kurz an.\n\nDer wichtigste Gedanke ist: [die Idee, in einem Satz].\n\nSchauen wir uns das an einem Beispiel an. [Das Beispiel, Schritt für Schritt, in kurzen Sätzen.]\n\nEin häufiger Fehler ist [der Fehler]. Du erkennst ihn daran, dass [das Zeichen]. So behebst du ihn: [die Lösung].\n\nJetzt bist du dran: [die Übung, mit einer Zeit].\n\nIn der nächsten Lektion nutzen wir das Ergebnis, um [der nächste Schritt].",
+   "parts": [
+    "Das Lernziel als etwas, das man tun und prüfen kann.",
+    "Was bereitliegen muss, bevor es losgeht.",
+    "Ein Gedanke pro Lektion.",
+    "Das Beispiel nimmt den größten Teil ein. Zeig es, während du es sagst.",
+    "Der Fehler und woran man ihn erkennt.",
+    "Eine Übung mit Zeitangabe, damit sie gleich gemacht wird.",
+    "Die Brücke zur nächsten Lektion."
+   ]
+  },
+  {
+   "id": "course-promo",
+   "name": "Vorstellung eines Onlinekurses",
+   "script": "Du möchtest [das Ziel deiner Teilnehmer], aber [was sie aufhält]?\n\nIch bin [dein Name]. [Deine Erfahrung, in einem Satz.] In diesem Kurs lernst du Schritt für Schritt, wie du [was man danach kann].\n\nWir starten mit [Modul eins]. Danach kommt [Modul zwei], und am Ende hast du [das fertige Ergebnis].\n\nDer Kurs ist richtig für dich, wenn [für wen]. Er ist nichts für dich, wenn [für wen nicht].\n\nJede Lektion dauert [Dauer] und endet mit [einer konkreten Übung].\n\nSchau dir die erste Lektion kostenlos an und entscheide dann, ob dir meine Art zu erklären liegt.",
+   "parts": [
+    "Wunsch und Hindernis in einer Frage.",
+    "Wer unterrichtet und was man danach kann.",
+    "Der Weg in drei Schritten, mit einem Ergebnis, das man zeigen kann.",
+    "Zu sagen, für wen er nichts ist, schafft Vertrauen.",
+    "Wie viel Zeit es braucht und was geübt wird.",
+    "Ausprobieren statt Zeitdruck."
+   ]
+  },
+  {
+   "id": "real-estate-listing",
+   "name": "Rundgang durch eine Immobilie",
+   "script": "[Das Beste an der Wohnung, in einem Satz], und das mitten in [Stadtteil].\n\nIch bin [dein Name] von [deine Firma], und ich zeige sie dir in einer Minute.\n\nWir kommen durch [der Eingang], und als Erstes fällt [ein sichtbares Detail] auf.\n\nDie Küche [was an ihr gut ist]. Von hier aus [was man sieht oder tut].\n\nEs gibt [Anzahl] Zimmer. Das Schlafzimmer [ein Detail], und dieses hier eignet sich als [eine konkrete Nutzung].\n\nDie Wohnung passt zu [für wen], weil [der Grund].\n\nSie kostet [Preis]. Wenn du sie sehen möchtest, schreib mir, dann nenne ich dir die nächsten Termine.",
+   "parts": [
+    "Das Beste und der Stadtteil im ersten Satz. Danach entscheidet sich, wer weiterschaut.",
+    "Wer du bist und wie lange es dauert.",
+    "Ein Detail, das die Kamera zeigt, während du es sagst.",
+    "Die Küche als Moment im Alltag.",
+    "Zimmer mit einer Nutzung statt mit Maßen.",
+    "Für wen sie passt. Wer sich erkennt, meldet sich.",
+    "Der Preis und ein einziger nächster Schritt."
+   ]
+  },
+  {
+   "id": "agent-intro",
+   "name": "Vorstellung als Immobilienmakler",
+   "script": "Wenn du überlegst, in [dein Gebiet] zu verkaufen, ist diese Minute für dich.\n\nIch bin [dein Name], und ich arbeite nur in [Stadtteile oder Ort]. Ich weiß, [ein Detail, das nur jemand von hier kennt].\n\nWenn du mit mir verkaufst, [Schritt eins]. Danach [Schritt zwei]. Und jeden [Rhythmus] hörst du von mir, [was du berichtest].\n\nWas ich nicht mache: [eine übliche Praxis, die du ablehnst].\n\nWenn du wissen willst, was dein Haus bringen würde, schick mir die Adresse. Du bekommst in [Frist] eine Antwort, unverbindlich.",
+   "parts": [
+    "Wen du ansprichst und wo. Alle anderen dürfen weiterscrollen.",
+    "Dein Gebiet, mit einem Detail als Beweis.",
+    "Wie die Zusammenarbeit läuft: zwei Schritte und ein fester Rhythmus.",
+    "Was du nicht machst. Das bleibt eher hängen als ein weiteres Versprechen.",
+    "Die Frage, die Verkäufer ohnehin haben, und eine Frist, die du einhältst."
+   ]
+  },
+  {
+   "id": "cold-video-outreach",
+   "name": "Videonachricht an Interessenten",
+   "script": "Hallo [Name], ich habe gesehen, dass [etwas Konkretes und Aktuelles aus der Firma].\n\nIch arbeite mit [ähnliche Firmen], und dann taucht oft [ein Problem] auf.\n\nBei [ein Kunde] haben wir das [wie, in einem Satz] gelöst, und [das Ergebnis].\n\nIch weiß nicht, ob das bei euch so ist. Falls ja, zeige ich dir in [Dauer], wie wir es gemacht haben.\n\nAntworte einfach mit Ja, dann schlage ich zwei Termine vor.",
+   "parts": [
+    "Der Name und etwas, das nur für diese Firma gilt.",
+    "Das Problem, das oft folgt. Du beschreibst und unterstellst nichts.",
+    "Ein Beleg mit einem Ergebnis, das du nachweisen kannst.",
+    "Du lässt den Ausweg offen: Vielleicht trifft es nicht zu.",
+    "Eine Antwort, für die ein Wort reicht."
+   ]
+  },
+  {
+   "id": "sales-follow-up",
+   "name": "Nachfassen nach einem Gespräch",
+   "script": "Hallo [Name], danke für das Gespräch am [Tag]. Hier die Zusammenfassung in einer Minute, falls du sie [wer entscheidet] zeigen möchtest.\n\nDu hast erzählt, dass [das Problem, in den Worten des Kunden] und euch das [was es kostet] kostet.\n\nMein Vorschlag: [das Angebot, in einem Satz]. Anfangen würde ich mit [der erste Schritt], das dauert [Zeitraum].\n\nEine Frage war noch offen: [die Frage]. Die Antwort ist: [die Antwort, klar].\n\nDer nächste Schritt ist [eine einzige Handlung] bis [Datum]. Wenn etwas nicht passt, sag es mir, dann ändern wir es.",
+   "parts": [
+    "Der Dank, und für wen das Video noch ist.",
+    "Das Problem in den Worten des Kunden. So merkt man, dass du zugehört hast.",
+    "Der Vorschlag und womit es losgeht.",
+    "Die offene Frage, ohne Umwege beantwortet.",
+    "Eine Handlung mit Datum, und die Erlaubnis, Nein zu sagen."
+   ]
+  },
+  {
+   "id": "about-me-video",
+   "name": "Vorstellungsvideo",
+   "script": "Hallo, ich bin [dein Name], und ich [was du machst, so wie du es einem Nachbarn sagen würdest].\n\nIch arbeite vor allem mit [mit wem], wenn [die Situation, in der man dich ruft].\n\nEin Beispiel: [ein Fall, in zwei, drei Sätzen, und wie er ausging].\n\nAm wichtigsten ist mir [ein Wert, mit einem Beleg].\n\nNach Feierabend [ein persönliches Detail].\n\nWenn du glaubst, dass ich helfen kann, [wie man dich erreicht].",
+   "parts": [
+    "Dein Name und was du machst, ohne Berufsbezeichnung.",
+    "Mit wem und wann. Wer dich braucht, erkennt sich wieder.",
+    "Ein Beispiel mit Ausgang. Dieser Teil bleibt im Kopf.",
+    "Ein Wert, den man überprüfen kann.",
+    "Ein kurzes persönliches Detail.",
+    "Ein einziger Weg, dich zu erreichen."
+   ]
+  }
+ ],
+ "fr": [
+  {
+   "id": "youtube-video",
+   "name": "Vidéo YouTube",
+   "script": "[L'accroche : une phrase qui dit la surprise ou le problème.]\n\nSi vous avez déjà [le problème de votre public], restez avec moi : à la fin de cette vidéo, vous saurez [le résultat].\n\nJe suis [votre prénom], et [pourquoi vous connaissez le sujet, en une phrase].\n\nCommençons par [point un]. [Expliquez-le en trois ou quatre phrases courtes.] Concrètement, cela donne : [un exemple rapide].\n\nEnsuite, [point deux]. La plupart des gens [l'erreur courante]. À la place, [quoi faire], parce que [pourquoi cela marche].\n\nEt enfin, [point trois]. C'est le plus important, car [pourquoi]. [Expliquez-le, puis montrez-le.]\n\nPour résumer : [point un], [point deux] et [point trois].\n\nSi cela vous a aidé, [une seule demande]. Et regardez maintenant [votre prochaine vidéo], elle reprend exactement ici.",
+   "parts": [
+    "L'accroche : une phrase, avant toute salutation.",
+    "À qui vous parlez et ce qu'on y gagne. Le reste de la vidéo tient cette promesse.",
+    "Qui vous êtes, en une phrase.",
+    "Le premier point, avec un exemple. C'est l'exemple qu'on retient.",
+    "Le deuxième point, face à l'erreur courante. Le contraste relance l'attention.",
+    "Le troisième, votre plus fort, gardé pour la fin.",
+    "Le résumé en une phrase, pour ceux qui ont sauté un passage.",
+    "Une demande et une vidéo suivante."
+   ]
+  },
+  {
+   "id": "channel-trailer",
+   "name": "Bande-annonce de chaîne",
+   "script": "Si vous voulez [ce que cherche votre public], vous êtes au bon endroit.\n\nMoi, c'est [votre prénom]. Chaque [jour], je publie une vidéo sur [votre sujet], sans [ce qui agace ailleurs].\n\nIci, vous trouverez [type de vidéo un], [type de vidéo deux] et [type de vidéo trois].\n\nJ'ai lancé cette chaîne parce que [votre raison, en une phrase].\n\nSi c'est ce que vous cherchiez, abonnez-vous et commencez par [la vidéo que vous conseillez]. À [jour].",
+   "parts": [
+    "Ce que veut votre public, avant votre prénom.",
+    "Qui vous êtes, ce que vous publiez et quel jour.",
+    "Trois types de vidéos, pour qu'on imagine la chaîne entière.",
+    "Une raison personnelle. Une phrase suffit.",
+    "Une seule demande et une vidéo pour commencer."
+   ]
+  },
+  {
+   "id": "short-form-hook",
+   "name": "Reel, TikTok ou Short",
+   "script": "Arrêtez de [ce que votre public fait mal].\n\nJe sais, [pourquoi on le fait]. Je le faisais aussi.\n\nMais regardez : [le changement, en une phrase].\n\nFaites ceci : [étape un], [étape deux], [étape trois].\n\nEssayez aujourd'hui et dites-moi [une question à laquelle on répond vite].",
+   "parts": [
+    "L'accroche est un ordre. Elle arrête le défilement.",
+    "Vous donnez raison au public avant de le contredire.",
+    "Toute l'idée en une phrase.",
+    "Trois étapes courtes, un plan pour chacune.",
+    "Une question à laquelle on répond en deux mots."
+   ]
+  },
+  {
+   "id": "linkedin-video",
+   "name": "Vidéo LinkedIn",
+   "script": "Il y a [durée], nous avons fait une erreur qui nous a coûté [ce qu'elle a coûté].\n\nNous pensions que [ce que vous croyiez]. En réalité, [ce qui se passait].\n\nNous l'avons compris le jour où [le moment précis].\n\nDepuis, [le changement], et [le résultat, avec un chiffre si vous en avez un].\n\nSi vous êtes en train de [la situation de votre lecteur], commencez par [la première étape].\n\nEt vous, comment faites-vous dans votre équipe ?",
+   "parts": [
+    "Une erreur et son prix. C'est l'inverse de se vanter, et c'est pour cela qu'on écoute.",
+    "Ce que vous croyiez, puis ce qui se passait.",
+    "Le moment exact. Un détail vrai vaut mieux que trois conseils.",
+    "Ce qui a changé. Ne donnez que des chiffres que vous pouvez prouver.",
+    "Une étape faisable cette semaine.",
+    "Une vraie question, qui appelle une réponse."
+   ]
+  },
+  {
+   "id": "course-lesson",
+   "name": "Leçon ou vidéo pédagogique",
+   "script": "À la fin de cette leçon, vous saurez [ce qu'on saura faire].\n\nIl vous faut [ce qu'il faut préparer]. S'il vous manque quelque chose, mettez la vidéo en pause.\n\nL'idée à retenir est celle-ci : [l'idée, en une phrase].\n\nPrenons un exemple. [L'exemple, étape par étape, en phrases courtes.]\n\nUne erreur fréquente est de [l'erreur]. Vous la reconnaissez parce que [le signe]. Pour la corriger, [la solution].\n\nÀ vous : [l'exercice, avec une durée].\n\nDans la prochaine leçon, nous utiliserons ce résultat pour [l'étape suivante].",
+   "parts": [
+    "L'objectif, comme une action que l'on peut vérifier.",
+    "Ce qu'il faut préparer, avant de commencer.",
+    "Une seule idée par leçon.",
+    "L'exemple prend la plus grande place. Montrez-le pendant que vous le dites.",
+    "L'erreur et le signe pour la reconnaître.",
+    "Un exercice avec une durée, pour qu'il soit fait tout de suite.",
+    "Le lien avec la leçon suivante."
+   ]
+  },
+  {
+   "id": "course-promo",
+   "name": "Présentation d'une formation",
+   "script": "Vous voulez [le résultat que cherche votre élève], mais [ce qui le freine] ?\n\nJe suis [votre prénom]. [Votre expérience, en une phrase.] Dans cette formation, vous apprendrez à [ce qu'on saura faire], étape par étape.\n\nNous commençons par [module un]. Ensuite vient [module deux], et vous terminez avec [le projet final].\n\nElle est faite pour vous si [à qui elle s'adresse]. Elle ne l'est pas si [à qui elle ne s'adresse pas].\n\nChaque leçon dure [durée] et se termine par [un exercice concret].\n\nRegardez la première leçon gratuitement, puis décidez si ma façon d'expliquer vous convient.",
+   "parts": [
+    "L'envie et le frein, dans la même question.",
+    "Qui enseigne et ce que l'on saura faire.",
+    "Le parcours en trois étapes, avec un résultat que l'on peut montrer.",
+    "Dire à qui elle ne s'adresse pas met les autres en confiance.",
+    "Le temps demandé et ce que l'on pratique.",
+    "Un essai plutôt que l'urgence."
+   ]
+  },
+  {
+   "id": "real-estate-listing",
+   "name": "Visite d'un bien immobilier",
+   "script": "[Le meilleur atout du bien, en une phrase], et c'est à [quartier].\n\nJe suis [votre prénom], de [votre agence], et je vous le fais visiter en une minute.\n\nOn entre par [l'entrée], et la première chose que l'on remarque, c'est [un détail visible].\n\nLa cuisine [son atout]. D'ici, [ce que l'on voit ou ce que l'on fait].\n\nIl y a [nombre] chambres. La principale [un détail], et celle-ci peut devenir [un usage concret].\n\nC'est un bien pour [à qui il convient], parce que [la raison].\n\nIl est à [prix]. Pour le visiter, écrivez-moi et je vous donne les prochains créneaux.",
+   "parts": [
+    "Le meilleur atout et le quartier, dès la première phrase.",
+    "Qui vous êtes et combien de temps cela dure.",
+    "Un détail que la caméra montre pendant que vous le dites.",
+    "La cuisine, racontée comme un moment de la journée.",
+    "Les pièces avec un usage plutôt que des mesures.",
+    "À qui il convient. Ceux qui se reconnaissent écrivent.",
+    "Le prix et une seule étape suivante."
+   ]
+  },
+  {
+   "id": "agent-intro",
+   "name": "Présentation d'un agent immobilier",
+   "script": "Si vous pensez vendre à [votre secteur], cette minute est pour vous.\n\nJe suis [votre prénom] et je travaille uniquement à [quartiers ou commune]. Je sais [un détail que seul quelqu'un du quartier connaît].\n\nQuand vous vendez avec moi, nous commençons par [étape un]. Ensuite, [étape deux]. Et chaque [rythme], je vous dis [ce que vous rapportez].\n\nCe que je ne fais pas : [une pratique courante que vous refusez].\n\nPour savoir à quel prix votre bien se vendrait, envoyez-moi l'adresse. Vous aurez une réponse sous [délai], sans engagement.",
+   "parts": [
+    "À qui vous parlez et où. Les autres peuvent passer.",
+    "Votre secteur, avec un détail qui le prouve.",
+    "Votre méthode : deux étapes et un rendez-vous régulier.",
+    "Ce que vous ne faites pas. On le retient mieux qu'une promesse de plus.",
+    "La question que se pose déjà le vendeur, et un délai que vous tenez."
+   ]
+  },
+  {
+   "id": "cold-video-outreach",
+   "name": "Vidéo de prospection",
+   "script": "Bonjour [prénom], j'ai vu que [un fait précis et récent sur l'entreprise].\n\nJe travaille avec [des entreprises semblables], et à ce moment-là, [un problème] apparaît souvent.\n\nChez [un client], nous l'avons réglé [comment, en une phrase], et [le résultat].\n\nJe ne sais pas si c'est votre cas. Si oui, je vous montre en [durée] comment nous avons fait.\n\nRépondez simplement oui, et je vous propose deux horaires.",
+   "parts": [
+    "Le prénom et un fait qui ne vaut que pour cette entreprise.",
+    "Le problème qui suit souvent. Vous décrivez, vous n'accusez pas.",
+    "Une preuve, avec un résultat que vous pouvez montrer.",
+    "Une porte de sortie : ce n'est peut-être pas son cas.",
+    "Une réponse d'un seul mot."
+   ]
+  },
+  {
+   "id": "sales-follow-up",
+   "name": "Relance après un rendez-vous",
+   "script": "Bonjour [prénom], merci pour notre échange de [jour]. Voici le résumé en une minute, si vous voulez le montrer à [la personne qui décide].\n\nVous m'avez dit que [le problème, avec ses mots], et que cela vous coûte [ce que cela coûte].\n\nMa proposition : [l'offre, en une phrase]. Je commencerais par [la première étape], qui prend [durée].\n\nIl restait une question : [la question]. La réponse est [la réponse, claire].\n\nLa suite, c'est [une seule action], avant le [date]. Si quelque chose ne va pas, dites-le-moi et nous changerons.",
+   "parts": [
+    "Merci, et à qui d'autre s'adresse la vidéo.",
+    "Son problème avec ses mots. On voit que vous avez écouté.",
+    "La proposition et par où l'on commence.",
+    "La question en suspens, avec une réponse nette.",
+    "Une action datée, et le droit de dire non."
+   ]
+  },
+  {
+   "id": "about-me-video",
+   "name": "Vidéo de présentation",
+   "script": "Bonjour, je suis [votre prénom] et je [ce que vous faites, comme vous le diriez à un voisin].\n\nJe travaille surtout avec [avec qui], quand [la situation où l'on vous appelle].\n\nUn exemple : [un cas, en deux ou trois phrases, avec la fin de l'histoire].\n\nCe qui compte le plus pour moi, c'est [une valeur, avec une preuve].\n\nEn dehors du travail, [un détail personnel].\n\nSi vous pensez que je peux vous aider, [comment vous joindre].",
+   "parts": [
+    "Votre prénom et ce que vous faites, sans intitulé de poste.",
+    "Avec qui et quand. Ceux qui ont besoin de vous se reconnaissent.",
+    "Un exemple avec sa fin. C'est la partie que l'on retient.",
+    "Une valeur que l'on peut vérifier.",
+    "Un détail humain, court.",
+    "Une seule façon de vous joindre."
+   ]
+  }
+ ],
+ "pt": [
+  {
+   "id": "youtube-video",
+   "name": "Vídeo do YouTube",
+   "script": "[O gancho: uma frase com a surpresa ou o problema.]\n\nSe você já [o problema do seu público], fica comigo, porque no fim deste vídeo você vai saber [o resultado].\n\nEu sou [seu nome] e [por que você entende disso, em uma frase].\n\nVamos começar por [ponto um]. [Explique em três ou quatro frases curtas.] Na prática fica assim: [um exemplo rápido].\n\nAgora, [ponto dois]. Quase todo mundo [o erro comum]. Em vez disso, [o que fazer], porque [por que funciona].\n\nE por último, [ponto três]. Esse é o mais importante, porque [o motivo]. [Explique e mostre.]\n\nResumindo: [ponto um], [ponto dois] e [ponto três].\n\nSe isso te ajudou, [um pedido só]. E assiste agora [seu próximo vídeo], que continua exatamente daqui.",
+   "parts": [
+    "O gancho: uma frase, antes de qualquer oi.",
+    "Com quem você fala e o que a pessoa ganha. O resto do vídeo cumpre essa promessa.",
+    "Quem é você, em uma frase.",
+    "O primeiro ponto, com exemplo. É do exemplo que as pessoas lembram.",
+    "O segundo ponto, contra o erro comum. O contraste segura a atenção no meio.",
+    "O terceiro, o mais forte, guardado para o final.",
+    "O resumo em uma frase, para quem pulou alguma parte.",
+    "Um pedido e um próximo vídeo."
+   ]
+  },
+  {
+   "id": "channel-trailer",
+   "name": "Trailer do canal",
+   "script": "Se você quer [o que o seu público busca], você está no canal certo.\n\nEu sou [seu nome] e toda [dia da semana] eu posto um vídeo sobre [seu assunto], sem [o que irrita nos outros canais].\n\nAqui você vai encontrar [tipo de vídeo um], [tipo de vídeo dois] e [tipo de vídeo três].\n\nEu comecei este canal porque [seu motivo, em uma frase].\n\nSe era isso que você procurava, se inscreva e comece por [o vídeo que você indica]. Até [dia da semana].",
+   "parts": [
+    "O que o público quer, antes do seu nome.",
+    "Quem é você, o que posta e em que dia.",
+    "Três tipos de vídeo, para a pessoa imaginar o canal inteiro.",
+    "Um motivo pessoal. Uma frase basta.",
+    "Um pedido só e um vídeo para começar."
+   ]
+  },
+  {
+   "id": "short-form-hook",
+   "name": "Reels, TikTok ou Shorts",
+   "script": "Para de [o que o seu público faz errado].\n\nEu sei, [por que todo mundo faz]. Eu também fazia.\n\nMas olha só: [a mudança, em uma frase].\n\nFaz assim: [passo um], [passo dois] e [passo três].\n\nTesta hoje e me conta [uma pergunta fácil de responder].",
+   "parts": [
+    "O gancho é uma ordem. Ele interrompe a rolagem.",
+    "Você dá razão ao público antes de discordar.",
+    "A ideia inteira em uma frase.",
+    "Três passos curtos, um plano para cada um.",
+    "Uma pergunta que se responde em duas palavras."
+   ]
+  },
+  {
+   "id": "linkedin-video",
+   "name": "Vídeo para o LinkedIn",
+   "script": "Há [tempo], a gente cometeu um erro que custou [o que custou].\n\nA gente achava que [o que vocês achavam]. Na verdade, [o que acontecia].\n\nSó percebemos quando [o momento exato].\n\nDesde então, [a mudança], e [o resultado, com um número se você tiver].\n\nSe você está [a situação de quem assiste], comece por [o primeiro passo].\n\nE aí na sua equipe, como vocês resolvem isso?",
+   "parts": [
+    "Um erro e o preço dele. É o contrário de se gabar, e por isso as pessoas escutam.",
+    "O que vocês achavam e o que acontecia.",
+    "O momento exato. Um detalhe real vale mais que três conselhos.",
+    "O que mudou. Use só números que você pode provar.",
+    "Um passo possível ainda nesta semana.",
+    "Uma pergunta de verdade, que pede resposta."
+   ]
+  },
+  {
+   "id": "course-lesson",
+   "name": "Videoaula",
+   "script": "No fim desta aula, você vai conseguir [o que o aluno vai saber fazer].\n\nPara isso, você precisa de [o que separar antes]. Se faltar alguma coisa, pause o vídeo e volte.\n\nA ideia principal é esta: [a ideia, em uma frase].\n\nVamos a um exemplo. [O exemplo, passo a passo, em frases curtas.]\n\nUm erro comum é [o erro]. Você percebe porque [o sinal]. Para corrigir, [a solução].\n\nAgora é a sua vez: [o exercício, com um tempo].\n\nNa próxima aula, a gente usa isso para [o próximo passo].",
+   "parts": [
+    "O objetivo, como algo que dá para fazer e conferir.",
+    "O que separar, antes de começar.",
+    "Uma ideia só por aula.",
+    "O exemplo ocupa a maior parte. Mostre enquanto fala.",
+    "O erro e o sinal para reconhecer.",
+    "Um exercício com tempo, para fazer na hora.",
+    "A ligação com a próxima aula."
+   ]
+  },
+  {
+   "id": "course-promo",
+   "name": "Apresentação de um curso",
+   "script": "Você quer [o resultado que o aluno busca], mas [o que atrapalha]?\n\nEu sou [seu nome]. [Sua experiência, em uma frase.] Neste curso eu te ensino a [o que o aluno vai saber fazer], passo a passo.\n\nA gente começa por [módulo um]. Depois vem [módulo dois], e você termina com [o projeto final].\n\nÉ para você se [para quem é]. Não é para você se [para quem não é].\n\nCada aula tem [duração] e termina com [um exercício concreto].\n\nAssista à primeira aula de graça e decida se o meu jeito de explicar funciona para você.",
+   "parts": [
+    "O desejo e o obstáculo na mesma pergunta.",
+    "Quem ensina e o que o aluno vai saber fazer.",
+    "O caminho em três etapas, com um final que dá para mostrar.",
+    "Dizer para quem não é dá confiança a quem é.",
+    "Quanto tempo pede e o que se pratica.",
+    "Uma aula de teste em vez de pressa."
+   ]
+  },
+  {
+   "id": "real-estate-listing",
+   "name": "Tour por um imóvel",
+   "script": "[O melhor do imóvel, em uma frase], e fica em [bairro].\n\nEu sou [seu nome], da [sua imobiliária], e te mostro tudo em um minuto.\n\nA gente entra por [a entrada], e a primeira coisa que chama a atenção é [um detalhe visível].\n\nA cozinha [o que ela tem de bom]. Daqui, [o que se vê ou o que se faz].\n\nSão [número] quartos. O principal [um detalhe], e este aqui serve de [um uso concreto].\n\nÉ um imóvel para [para quem combina], porque [o motivo].\n\nO valor é [preço]. Para visitar, me manda uma mensagem que eu te passo os próximos horários.",
+   "parts": [
+    "O melhor e o bairro, já na primeira frase.",
+    "Quem é você e quanto tempo vai durar.",
+    "Um detalhe que a câmera mostra enquanto você fala.",
+    "A cozinha contada como um momento do dia.",
+    "Os quartos com um uso, em vez de medidas.",
+    "Para quem combina. Quem se reconhece manda mensagem.",
+    "O preço e um próximo passo só."
+   ]
+  },
+  {
+   "id": "agent-intro",
+   "name": "Apresentação de corretor de imóveis",
+   "script": "Se você está pensando em vender em [sua região], este minuto é para você.\n\nEu sou [seu nome] e trabalho só em [bairros ou cidade]. Eu sei [um detalhe que só quem é daqui conhece].\n\nQuando você vende comigo, primeiro [passo um]. Depois, [passo dois]. E toda [frequência] eu te conto [o que você informa].\n\nO que eu não faço é [uma prática comum que você recusa].\n\nSe quer saber por quanto o seu imóvel venderia, me manda o endereço. Eu respondo em [prazo], sem compromisso.",
+   "parts": [
+    "Com quem você fala e onde. Os outros podem passar.",
+    "A sua região, com um detalhe que prova.",
+    "Como é trabalhar com você: dois passos e uma rotina.",
+    "O que você não faz. Fica mais na memória do que outra promessa.",
+    "A pergunta que o vendedor já tem e um prazo que você cumpre."
+   ]
+  },
+  {
+   "id": "cold-video-outreach",
+   "name": "Vídeo de vendas para um cliente",
+   "script": "Oi, [nome]. Vi que [algo concreto e recente da empresa].\n\nEu trabalho com [empresas parecidas], e quando isso acontece costuma aparecer [um problema].\n\nCom [um cliente], a gente resolveu [como, em uma frase], e [o resultado].\n\nNão sei se é o seu caso. Se for, eu te mostro em [duração] como a gente fez.\n\nMe responde só com um sim que eu mando dois horários.",
+   "parts": [
+    "O nome e algo que só vale para essa empresa.",
+    "O problema que costuma vir depois. Você descreve, não acusa.",
+    "Uma prova, com um resultado que você consegue mostrar.",
+    "Uma saída fácil: talvez não seja o caso.",
+    "Uma resposta de uma palavra."
+   ]
+  },
+  {
+   "id": "sales-follow-up",
+   "name": "Follow-up depois de uma reunião",
+   "script": "Oi, [nome], obrigado pela conversa de [dia]. Aqui vai o resumo em um minuto, caso você queira mostrar para [quem decide].\n\nVocê me contou que [o problema, com as palavras dele], e que isso custa [o que custa].\n\nA minha proposta é [a oferta, em uma frase]. Eu começaria por [o primeiro passo], que leva [prazo].\n\nFicou uma dúvida: [a dúvida]. A resposta é [a resposta, clara].\n\nO próximo passo é [uma ação só], até [data]. Se alguma coisa não encaixar, me fala que a gente muda.",
+   "parts": [
+    "O obrigado, e para quem mais é o vídeo.",
+    "O problema com as palavras do cliente. Mostra que você ouviu.",
+    "A proposta e por onde começa.",
+    "A dúvida em aberto, respondida sem rodeio.",
+    "Uma ação com data, e a liberdade de dizer não."
+   ]
+  },
+  {
+   "id": "about-me-video",
+   "name": "Apresentação pessoal",
+   "script": "Oi, eu sou [seu nome] e eu [o que você faz, como contaria para um vizinho].\n\nTrabalho principalmente com [com quem], quando [a situação em que te chamam].\n\nUm exemplo: [um caso, em duas ou três frases, com o final].\n\nO que mais importa para mim é [um valor, com uma prova].\n\nFora do trabalho, [um detalhe seu].\n\nSe você acha que eu posso ajudar, [como falar com você].",
+   "parts": [
+    "O seu nome e o que você faz, sem o nome do cargo.",
+    "Com quem e quando. Quem precisa de você se reconhece.",
+    "Um exemplo com final. É a parte que fica.",
+    "Um valor que dá para conferir.",
+    "Um detalhe humano, curto.",
+    "Um jeito só de falar com você."
+   ]
+  }
+ ],
+ "ja": [
+  {
+   "id": "youtube-video",
+   "name": "YouTube動画",
+   "script": "［冒頭のひとこと。意外な事実か、困りごとを一文で。］\n\n［見ている人の困りごと］という方は、最後まで見てください。この動画を見終わるころには、［得られる結果］がわかります。\n\n［名前］です。［このテーマにくわしい理由を一文で］。\n\nまずは、［ポイント1］です。［短い文で三つか四つ、説明する。］たとえば、［短い例］。\n\n次に、［ポイント2］です。多くの人は［よくある間違い］。そうではなく、［代わりにすること］。［うまくいく理由］からです。\n\n最後に、［ポイント3］です。これがいちばん大事です。［理由と、やって見せる説明。］\n\nまとめます。［ポイント1］、［ポイント2］、［ポイント3］。この三つです。\n\n役に立ったら、［お願いをひとつ］。続きは［次の動画］で話しています。",
+   "parts": [
+    "あいさつより先に、ひとことで引きつけます。",
+    "だれに話しているか、何がわかるか。この約束を動画全体で守ります。",
+    "自己紹介は一文で。",
+    "ポイント1は例とセットで。記憶に残るのは例のほうです。",
+    "ポイント2は、よくある間違いと並べます。動画の中ほどで飽きさせません。",
+    "いちばん強いポイント3は最後に。",
+    "まとめは一文で。とばして見た人のためでもあります。",
+    "お願いはひとつ、次の動画もひとつ。"
+   ]
+  },
+  {
+   "id": "channel-trailer",
+   "name": "チャンネル紹介",
+   "script": "［見ている人がしたいこと］と思っている方、このチャンネルがお役に立てます。\n\n［名前］です。毎週［曜日］に、［テーマ］の動画を出しています。［ほかのチャンネルでよくある不満］はありません。\n\nここでは、［動画の種類1］、［動画の種類2］、［動画の種類3］を紹介しています。\n\nこのチャンネルを始めたのは、［理由をひとことで］からです。\n\n気に入ったらチャンネル登録をして、まずは［おすすめの動画］を見てみてください。では、また［曜日］に。",
+   "parts": [
+    "名前より先に、見ている人がしたいことを言います。",
+    "だれが、何を、いつ配信するか。守れる約束だけにします。",
+    "動画の種類を三つ。チャンネル全体が想像できます。",
+    "始めた理由をひとことで。短くてかまいません。",
+    "お願いはひとつ。最初に見る動画もひとつにしぼります。"
+   ]
+  },
+  {
+   "id": "short-form-hook",
+   "name": "ショート動画",
+   "script": "［見ている人がやりがちなこと］、やめてみませんか。\n\nわかります。［そうしてしまう理由］ですよね。私もそうでした。\n\nでも、実は［変えることを一文で］。\n\nやり方は三つ。［手順1］。［手順2］。［手順3］。\n\n今日ためして、［すぐ答えられる質問］、コメントで教えてください。",
+   "parts": [
+    "やめることから言うと、指が止まります。",
+    "まず共感してから、違うことを言います。",
+    "伝えたいことを一文で。ここだけでも役に立つようにします。",
+    "短い手順を三つ。画面もひとつずつ切りかえます。",
+    "二、三語で答えられる質問で終わります。"
+   ]
+  },
+  {
+   "id": "linkedin-video",
+   "name": "LinkedIn・ビジネスSNSの動画",
+   "script": "［時期］、私たちは［失ったもの］につながる失敗をしました。\n\n原因は［思いこんでいたこと］だと考えていました。でも、実際は［本当の原因］でした。\n\n気づいたのは、［具体的な場面］のときです。\n\nそれからは［変えたこと］。その結果、［結果。あれば数字も］。\n\nもし今、［見ている人の状況］なら、まず［最初の一歩］から始めてみてください。\n\nみなさんの職場では、どうしていますか。",
+   "parts": [
+    "失敗と、その代償から。自慢ではないので、聞いてもらえます。",
+    "思いこみと、実際の原因。",
+    "気づいた場面。ひとつの具体的な話は、三つの助言より強いです。",
+    "変えたことと結果。数字は、示せるものだけにします。",
+    "今週できる一歩をひとつ。",
+    "本当に答えを聞きたい質問で終わります。"
+   ]
+  },
+  {
+   "id": "course-lesson",
+   "name": "授業動画・講座の1回分",
+   "script": "この動画が終わるころには、［できるようになること］。\n\n用意するものは［必要なもの］です。まだの方は、動画を止めて取ってきてください。\n\nいちばん大事なのは、［考え方を一文で］ということです。\n\n例で見てみましょう。［例を、短い文で一歩ずつ。］\n\nよくある間違いは［間違い］です。［気づくための目印］なら、それです。直し方は、［直し方］。\n\nでは、やってみましょう。［練習と、その時間。］\n\n次の回では、今日作ったものを使って、［次の内容］に進みます。",
+   "parts": [
+    "目標は、できたかどうか確かめられる形で。",
+    "用意するものは、始める前に伝えます。",
+    "ひとつの動画で伝える考え方は、ひとつ。",
+    "例にいちばん時間を使います。話しながら見せます。",
+    "間違いと、それに気づく目印。",
+    "時間を決めると、その場で練習してもらえます。",
+    "次の回へのつなぎ。"
+   ]
+  },
+  {
+   "id": "course-promo",
+   "name": "オンライン講座の紹介",
+   "script": "［受講する人がしたいこと］けれど、［つまずく理由］。そんなことはありませんか。\n\n［名前］です。［経験を一文で］。この講座では、［できるようになること］を、一歩ずつお教えします。\n\n最初は［第1章］から始めます。次に［第2章］。最後には［完成するもの］ができあがります。\n\nこの講座は、［向いている人］のための講座です。［向いていない人］には向いていません。\n\n一回の長さは［時間］。毎回、［具体的な練習］で終わります。\n\n最初の一回は無料で見られます。私の説明が合うかどうか、見てから決めてください。",
+   "parts": [
+    "したいことと、つまずく理由を、ひとつの問いかけに。",
+    "だれが教え、何ができるようになるか。",
+    "三段階の流れと、人に見せられる完成品。",
+    "向いていない人も言うと、信頼されます。",
+    "必要な時間と、練習の内容。",
+    "急がせるより、ためしてもらいます。"
+   ]
+  },
+  {
+   "id": "real-estate-listing",
+   "name": "不動産の物件紹介",
+   "script": "［いちばんの魅力を一文で］。場所は［地域］です。\n\n［会社名］の［名前］です。一分でご案内します。\n\n玄関を入ると、まず目に入るのが［見てわかる特徴］です。\n\nキッチンは［良いところ］。ここから［見えるもの、できること］。\n\n部屋は［数］つ。寝室は［特徴］。こちらの部屋は［具体的な使い方］に使えます。\n\n［合う人］に合う家です。［理由］からです。\n\n価格は［価格］です。内見をご希望の方は、メッセージをください。空いている日をお伝えします。",
+   "parts": [
+    "いちばんの魅力と地域を最初の一文で。",
+    "だれが、どのくらいの長さで案内するか。",
+    "話しながら映せる特徴をひとつ。",
+    "キッチンは、暮らしの一場面として。",
+    "広さではなく、部屋の使い方を。",
+    "だれに合うか。自分のことだと思った人が連絡をくれます。",
+    "価格と、次にすることをひとつだけ。"
+   ]
+  },
+  {
+   "id": "agent-intro",
+   "name": "不動産営業の自己紹介",
+   "script": "［担当地域］で売却を考えている方に、一分だけお話しします。\n\n［名前］です。担当は［町名や市］だけです。［地元で働く人しか知らないこと］も知っています。\n\nお任せいただくと、まず［進め方1］。次に［進め方2］。そして［頻度］、［報告する内容］をお伝えします。\n\nしないと決めていることがあります。［よくあるけれど、しないこと］です。\n\nご自宅がいくらで売れそうか知りたい方は、住所を送ってください。［期限］でお返事します。費用はかかりません。",
+   "parts": [
+    "だれに、どの地域の話をするか。",
+    "くわしさは、ひとつの具体例で伝えます。",
+    "進め方を二つと、決まった報告。",
+    "しないことは、約束よりも記憶に残ります。",
+    "売主がもともと知りたいことと、守れる期限。"
+   ]
+  },
+  {
+   "id": "cold-video-outreach",
+   "name": "営業の動画メッセージ",
+   "script": "［相手の名前］様、はじめまして。［相手の会社の、最近の具体的なこと］を拝見しました。\n\n私は［似た会社］のお手伝いをしています。その時期によく出てくるのが、［課題］です。\n\n［お客様］では、［方法を一文で］。その結果、［結果］。\n\n御社に当てはまるかどうかは、わかりません。もし当てはまるようでしたら、［時間］で方法をご説明します。\n\n「はい」とだけご返信ください。候補の時間を二つお送りします。",
+   "parts": [
+    "名前と、その会社にしか当てはまらない話題。",
+    "その時期によくある課題。決めつけずに話します。",
+    "実例をひとつ。示せる結果だけにします。",
+    "当てはまらないかもしれない、と逃げ道を残します。",
+    "ひとことで返せるお願い。"
+   ]
+  },
+  {
+   "id": "sales-follow-up",
+   "name": "商談後のフォロー",
+   "script": "［相手の名前］様、［曜日］はありがとうございました。［決める人］にもお見せいただけるよう、一分にまとめました。\n\n［相手の言葉で、課題］とうかがいました。そのために［かかっている手間や費用］とのことでした。\n\nご提案は、［提案を一文で］です。まず［最初の一歩］から始めます。［期間］でできます。\n\nひとつ、宿題が残っていました。［残った疑問］。答えは、［はっきりした答え］です。\n\n次は、［お願いをひとつ］を［期日］までにお願いします。合わないところがあれば、教えてください。変えます。",
+   "parts": [
+    "お礼と、ほかにだれが見る動画か。",
+    "課題は相手の言葉で。聞いていたことが伝わります。",
+    "提案と、始める場所。",
+    "残った疑問に、まっすぐ答えます。",
+    "期日のあるお願いをひとつ。断りやすさも残します。"
+   ]
+  },
+  {
+   "id": "about-me-video",
+   "name": "自己紹介動画",
+   "script": "はじめまして。［名前］です。［していることを、近所の人に話すように］。\n\n［相手］と仕事をすることが多く、［声がかかる場面］に呼ばれます。\n\nたとえば、［実際の話を二、三文で。どうなったかまで。］\n\n大切にしているのは、［大切にしていること］です。［それがわかる行動］。\n\n休みの日は、［ひとことで］。\n\nお役に立てそうでしたら、［連絡方法］。",
+   "parts": [
+    "名前と、していること。肩書きより、ふだんの言葉で。",
+    "だれと、どんなときに。必要としている人が気づきます。",
+    "結末のある話をひとつ。いちばん記憶に残る部分です。",
+    "大切にしていることは、行動で示します。",
+    "人柄がわかることを、短く。",
+    "連絡方法はひとつだけ。"
+   ]
+  }
+ ]
+}

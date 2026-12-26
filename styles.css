@@ -1,0 +1,119 @@
+.yapcam-teleprompter {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  overflow: hidden;
+}
+
+.yapcam-stage {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  scrollbar-width: none;
+  container-type: size;
+  cursor: pointer;
+}
+
+.yapcam-stage:focus-visible {
+  box-shadow: inset 0 0 0 2px var(--background-modifier-border-focus);
+}
+
+.yapcam-stage.is-mirrored {
+  transform: scaleX(-1);
+}
+
+.yapcam-column {
+  width: var(--yapcam-width);
+  margin: 0 auto;
+  padding: 24cqh 16px 70cqh;
+  font-size: var(--yapcam-size);
+  line-height: 1.4;
+  color: var(--text-normal);
+  overflow-wrap: anywhere;
+}
+
+.yapcam-column p {
+  margin: 0 0 0.7em;
+  white-space: pre-line;
+}
+
+.yapcam-column .yapcam-heading {
+  font-size: 0.5em;
+  font-weight: var(--font-semibold);
+  color: var(--text-muted);
+}
+
+.hides-headings .yapcam-heading:not(.is-empty) {
+  display: none;
+}
+
+.yapcam-count {
+  position: absolute;
+  inset: 0 0 48px;
+  display: grid;
+  place-items: center;
+  font-size: 120px;
+  font-weight: var(--font-semibold);
+  color: var(--interactive-accent);
+  pointer-events: none;
+}
+
+.yapcam-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 8px;
+  border-top: 1px solid var(--background-modifier-border);
+  background: var(--background-secondary);
+}
+
+.yapcam-pace,
+.yapcam-left {
+  font-size: var(--font-ui-small);
+  font-variant-numeric: tabular-nums;
+  color: var(--text-muted);
+}
+
+.yapcam-pace {
+  min-width: 28px;
+  text-align: center;
+}
+
+.yapcam-left {
+  margin-inline-start: 8px;
+}
+
+.yapcam-pick {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.yapcam-pick small {
+  display: block;
+  color: var(--text-muted);
+}
+
+.yapcam-pick > span {
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.yapcam-qr {
+  display: block;
+  width: 200px;
+  height: 200px;
+  margin: 0 auto;
+}
+
+.yapcam-qr rect {
+  fill: #fff;
+}
+
+.yapcam-qr path {
+  fill: #000;
+}

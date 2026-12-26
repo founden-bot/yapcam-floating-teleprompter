@@ -1,0 +1,10 @@
+{
+  "id": "yapcam-teleprompter",
+  "name": "YapCam Teleprompter",
+  "version": "1.0.0",
+  "minAppVersion": "1.13.0",
+  "description": "Read the note you are in from a teleprompter, see how long it takes out loud, and start from ready-made video scripts in six languages.",
+  "author": "YapCam",
+  "authorUrl": "https://yapcam.cc",
+  "isDesktopOnly": false
+}
