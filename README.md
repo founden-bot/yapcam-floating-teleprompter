@@ -105,3 +105,12 @@ Updated December 2026 for 2027 YouTube creators, speakers, founders, and online 
 - **Web Pro & OBS Voice (`START2027`, 25% off first payment):** Auto-applied at [yapcam.cc/pricing](https://yapcam.cc/pricing?utm_source=github&utm_medium=repo&utm_campaign=floating-v2027-2) (Web Pro Voice **$7.49 once**, Web Pro Lifetime **$36.75 once**, or 7-day $0-today free trial).
 - **OBS Studio Phone QR Unlock:** Inside the OBS Custom Browser Dock (`https://yapcam.cc/dock`), scan the Pro QR code with your phone to unlock via Apple Pay or Google Pay with zero card typing inside OBS.
 - **iPhone, iPad & Apple Silicon Mac App:** Redeem `START2027` for **1 month free** on YapCam Pro Yearly, or `JAN2027` for **2 weeks free** on Monthly at [yapcam.cc/new-year-video-scripts](https://yapcam.cc/new-year-video-scripts?utm_source=github&utm_medium=repo&utm_campaign=floating-v2027-2).
+
+## January 2027 Offers & Native Mac/iOS Apps
+
+- **YapCam for Mac on Setapp (Apple Silicon, macOS 26+):** Floats over full-screen Zoom, Keynote, Loom, and OBS with on-device voice following (7 free days on Setapp): https://setapp.com/apps/yapcam
+- **YapCam on the App Store (iPhone, iPad & Apple Silicon Mac):** Free download with 33-language on-device voice following: https://apps.apple.com/app/id6809358324
+  - Code `START2027`: first month of YapCam Pro Yearly free (through Feb 28, 2027)
+  - Code `JAN2027`: first two weeks of YapCam Pro Monthly free (through Feb 28, 2027)
+- **YapCam Web Pro (Windows, Intel Mac, OBS Dock, Browser Floating Window):** 7-day free trial ($0 due today) + code `START2027` auto-applied for 25% off through Jan 31, 2027 ($7.49 once for Web Pro Voice, $36.75 once for Lifetime): https://yapcam.cc/pricing
+- **Free 2027 Educator, Podcaster & Sales-Video Script Pack (12 CC BY 4.0 scripts):** https://github.com/founden-bot/video-script-templates/releases/tag/v2027.4
