@@ -25,6 +25,7 @@ writeFileSync(join(vault, "Weekly video.md"), note);
 writeFileSync(join(home, "obsidian.json"), JSON.stringify({ vaults: { a1b2c3d4e5f60718: { path: vault, ts: Date.now(), open: true } } }));
 
 const obsidian = spawn(join(app, "obsidian"), ["--no-sandbox", "--remote-debugging-port=9333", `--user-data-dir=${home}`], { stdio: "ignore" });
+let page;
 const until = async (what, check, seconds = 40) => {
   for (let tries = 0; tries < seconds * 4; tries += 1) {
     const value = await Promise.resolve().then(check).catch(() => null);
@@ -36,10 +37,11 @@ const until = async (what, check, seconds = 40) => {
 
 try {
   const browser = await until("the debugger", () => chromium.connectOverCDP("http://127.0.0.1:9333"));
-  const page = await until("the vault", async () => {
+  page = await until("the vault", async () => {
     for (const one of browser.contexts().flatMap((context) => context.pages())) if (await one.evaluate(() => Boolean(window.app?.workspace?.layoutReady))) return one;
     return null;
   });
+  page.on("console", (message) => { if (message.type() === "error") console.error("console:", message.text().slice(0, 400)); });
   page.on("pageerror", (error) => { console.error("page error:", error.message); process.exitCode = 1; });
   const trust = page.getByRole("button", { name: /trust author/i });
   await trust.click({ timeout: 8000 }).catch(() => console.log("no trust question"));
@@ -89,7 +91,7 @@ try {
   assert.equal(await top(), 0);
 
   await run("insert-script");
-  await page.locator(".yapcam-pick").first().waitFor();
+  await page.locator(".yapcam-pick").first().waitFor({ timeout: 8000 });
   assert.equal(await page.locator(".yapcam-pick").count(), 11);
   await page.screenshot({ path: "shots/scripts.png" });
   await page.keyboard.type("listing");
@@ -104,6 +106,11 @@ try {
   await page.getByRole("button", { name: "Make the link" }).waitFor();
   await page.screenshot({ path: "shots/phone.png" });
   console.log("the plugin works in Obsidian", await page.evaluate(() => navigator.userAgent.match(/obsidian\/[\d.]+/i)?.[0] ?? ""));
+} catch (error) {
+  await page?.screenshot({ path: "shots/failure.png" }).catch(() => {});
+  console.error(await page?.evaluate(() => document.querySelector(".modal-container")?.outerHTML.slice(0, 1500) ?? "no dialog").catch(String));
+  console.error(error);
+  process.exitCode = 1;
 } finally {
   obsidian.kill("SIGKILL");
 }
