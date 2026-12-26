@@ -116,6 +116,7 @@ export default class YapCamTeleprompter extends Plugin {
       ?? (this.settings.window && Platform.isDesktopApp ? workspace.openPopoutLeaf() : workspace.getLeaf("tab"));
     await leaf.setViewState({ type: VIEW_TYPE, active: true, state: { path, part } });
     await workspace.revealLeaf(leaf);
+    if (leaf.view instanceof TeleprompterView) leaf.view.focus();
   }
 
   private pickScript(): void {

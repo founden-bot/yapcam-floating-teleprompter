@@ -1,4 +1,4 @@
-import { ItemView, Scope, TFile, setIcon, type ViewStateResult, type WorkspaceLeaf } from "obsidian";
+import { ItemView, TFile, setIcon, type ViewStateResult, type WorkspaceLeaf } from "obsidian";
 import { FASTEST, SLOWEST, clock, countWords, linesOf, wordsToSay, type Line } from "./core";
 import type YapCamTeleprompter from "./main";
 import { fill } from "./words";
@@ -28,21 +28,6 @@ export class TeleprompterView extends ItemView {
     super(leaf);
     this.icon = "scroll-text";
     this.navigation = false;
-    this.scope = new Scope(this.app.scope);
-    const keys: [string, () => void][] = [
-      [" ", () => this.toggle()],
-      ["ArrowUp", () => this.changePace(10)],
-      ["ArrowDown", () => this.changePace(-10)],
-      ["Home", () => this.restart()],
-      ["+", () => this.changeSize(4)],
-      ["=", () => this.changeSize(4)],
-      ["-", () => this.changeSize(-4)],
-    ];
-    for (const [key, act] of keys)
-      this.scope.register(null, key, () => {
-        act();
-        return false;
-      });
   }
 
   getViewType(): string {
@@ -85,6 +70,7 @@ export class TeleprompterView extends ItemView {
       this.showTime();
     });
     this.registerDomEvent(this.stage, "click", () => this.toggle());
+    this.registerDomEvent(this.contentEl, "keydown", (event) => this.key(event));
 
     const bar = this.contentEl.createDiv({ cls: "yapcam-bar" });
     const button = (icon: string, label: string, act: () => void) => {
@@ -117,6 +103,30 @@ export class TeleprompterView extends ItemView {
 
   async onClose(): Promise<void> {
     this.stop();
+  }
+
+  /** Puts the keyboard on the text, so Space starts it. */
+  focus(): void {
+    this.stage.focus({ preventScroll: true });
+  }
+
+  private key(event: KeyboardEvent): void {
+    if (event.ctrlKey || event.metaKey || event.altKey) return;
+    // Space on a button presses that button.
+    if (event.key === " " && event.target !== this.stage) return;
+    const act = {
+      " ": () => this.toggle(),
+      ArrowUp: () => this.changePace(10),
+      ArrowDown: () => this.changePace(-10),
+      Home: () => this.restart(),
+      "+": () => this.changeSize(4),
+      "=": () => this.changeSize(4),
+      "-": () => this.changeSize(-4),
+    }[event.key];
+    if (!act) return;
+    event.preventDefault();
+    event.stopPropagation();
+    act();
   }
 
   /** Settings changed: show them at once, holding the place in the text. */

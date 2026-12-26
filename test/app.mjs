@@ -62,7 +62,7 @@ try {
 
   const top = () => stage.evaluate((el) => el.scrollTop);
   assert.equal(await top(), 0);
-  await stage.press("Space");
+  await page.keyboard.press("Space");
   await page.waitForTimeout(1200);
   assert.match(await page.locator(".yapcam-count").innerText(), /[12]/);
   await page.waitForTimeout(3300);
