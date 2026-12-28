@@ -121,3 +121,9 @@ Updated December 2026 for 2027 YouTube creators, speakers, founders, and online 
 - **VS Code, Cursor & Windsurf Extension (`.vsix`):** [yapcam.cc/vscode](https://yapcam.cc/vscode) (live status-bar WPM skipping frontmatter and code blocks)
 - **Obsidian & Logseq Plugins (MIT):** [yapcam.cc/obsidian](https://yapcam.cc/obsidian) | [yapcam.cc/logseq](https://yapcam.cc/logseq)
 - **YapCam for iPhone, iPad & Apple Silicon Mac:** [App Store](https://apps.apple.com/app/id6809358324) (codes `START2027` for 1 month free Yearly or `JAN2027` for 2 weeks free Monthly through Jan 31, 2027)
+
+## Teams, Online Courses & Multilingual Playbooks (EN / DE / JA / ES)
+
+- **B2B Sales, Agencies & Executive Teams (5 or 15 seats, 7-day trial):** [yapcam.cc/teams](https://yapcam.cc/teams?utm_source=github&utm_medium=readme&utm_campaign=course_sales_multilingual_2027) and [Send-a-Script](https://yapcam.cc/send-script?utm_source=github&utm_medium=readme&utm_campaign=course_sales_multilingual_2027)
+- **Online Course Instructors & University Faculty:** [yapcam.cc/education](https://yapcam.cc/education?utm_source=github&utm_medium=readme&utm_campaign=course_sales_multilingual_2027) and [Slide Notes to Teleprompter](https://yapcam.cc/slide-notes-teleprompter?utm_source=github&utm_medium=readme&utm_campaign=course_sales_multilingual_2027)
+- **Localized Hubs & 2027 PDF Playbooks:** [Deutsch (yapcam.cc/de)](https://yapcam.cc/de?utm_source=github&utm_medium=readme&utm_campaign=course_sales_multilingual_2027) | [日本語 (yapcam.cc/ja)](https://yapcam.cc/ja?utm_source=github&utm_medium=readme&utm_campaign=course_sales_multilingual_2027) | [Español (yapcam.cc/es)](https://yapcam.cc/es?utm_source=github&utm_medium=readme&utm_campaign=course_sales_multilingual_2027) | [Download v2027.8 Playbooks](https://github.com/founden-bot/video-script-templates/releases/tag/v2027.8)
