@@ -4,10 +4,10 @@ Keep natural eye contact on Zoom, Google Meet, Microsoft Teams, PowerPoint, Goog
 
 - **Firefox Add-ons (Live):** [Install for Firefox](https://addons.mozilla.org/addon/yapcam-teleprompter/)
 - **Microsoft Edge Add-ons (Live):** [Install for Microsoft Edge](https://microsoftedge.microsoft.com/addons/detail/kkjmeinplhmikledijgillgaoffeefap)
-- **Browser Extension Home (Manifest V3):** [yapcam.cc/extension](https://yapcam.cc/extension)
-- **Slide Notes to Teleprompter (PowerPoint, Google Slides, Keynote):** [yapcam.cc/slide-notes-teleprompter](https://yapcam.cc/slide-notes-teleprompter)
-- **OBS Studio Custom Browser Dock:** [yapcam.cc/obs-dock](https://yapcam.cc/obs-dock)
-- **Full Web Teleprompter & Webcam Recorder:** [yapcam.cc/teleprompter?mode=record](https://yapcam.cc/teleprompter?mode=record)
+- **Browser Extension Home (Manifest V3):** [yapcam.cc/extension](https://yapcam.cc/extension?utm_source=github&utm_medium=oss&utm_campaign=obs_floating_prompter)
+- **Slide Notes to Teleprompter (PowerPoint, Google Slides, Keynote):** [yapcam.cc/slide-notes-teleprompter](https://yapcam.cc/slide-notes-teleprompter?utm_source=github&utm_medium=oss&utm_campaign=obs_floating_prompter)
+- **OBS Studio Custom Browser Dock:** [yapcam.cc/obs-dock](https://yapcam.cc/obs-dock?utm_source=github&utm_medium=oss&utm_campaign=obs_floating_prompter)
+- **Full Web Teleprompter & Webcam Recorder:** [yapcam.cc/teleprompter?mode=record](https://yapcam.cc/teleprompter?mode=record&utm_source=github&utm_medium=oss&utm_campaign=obs_floating_prompter)
 - **iPhone & iPad 4K Voice-Following App:** [App Store](https://apps.apple.com/app/id6809358324)
 
 ## What is included
@@ -37,7 +37,7 @@ Want the dock without a website, fully offline? [obs-teleprompter-dock](https://
 - the script moves while you speak and waits when you pause;
 - one press takes you back to where the last take began.
 
-The password stays in the dock on your computer, and no sound leaves OBS: the dock only learns how loud the microphone is. It moves at the words per minute you set. Prefer word-by-word following? Let your phone or your normal browser listen: the script in OBS then follows what you say, and catches up when you skip. Voice is free 3 times a week (half an hour each) and unlimited with [Web Pro](https://yapcam.cc/pricing); scrolling at a set speed is free without limits.
+The password stays in the dock on your computer, and no sound leaves OBS: the dock only learns how loud the microphone is. It moves at the words per minute you set. Prefer word-by-word following? Let your phone or your normal browser listen: the script in OBS then follows what you say, and catches up when you skip. Voice is free 3 times a week (half an hour each) and unlimited with [Web Pro](https://yapcam.cc/pricing?utm_source=github&utm_medium=oss&utm_campaign=obs_floating_prompter); scrolling at a set speed is free without limits.
 
 The dock speaks English, Spanish, Portuguese, German, French, Japanese, Italian, Korean, Turkish and Indonesian. Setup guides with OBS's own menu names in each language: [English](https://yapcam.cc/obs-dock) · [Español](https://yapcam.cc/obs-dock/es) · [Português](https://yapcam.cc/obs-dock/pt) · [Deutsch](https://yapcam.cc/obs-dock/de) · [Français](https://yapcam.cc/obs-dock/fr) · [日本語](https://yapcam.cc/obs-dock/ja) · [Italiano](https://yapcam.cc/obs-dock/it) · [한국어](https://yapcam.cc/obs-dock/ko) · [Türkçe](https://yapcam.cc/obs-dock/tr) · [Bahasa Indonesia](https://yapcam.cc/obs-dock/id)
 
